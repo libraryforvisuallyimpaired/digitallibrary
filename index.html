@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi" class="h-full">
+<html data-mode="mode1" lang="vi" class="h-full">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -61,18 +61,46 @@
 .fa-volume-high{--fa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 512'%3E%3Cpath d='M533.6 32.5C598.5 85.3 640 165.8 640 256s-41.5 170.8-106.4 223.5c-10.3 8.4-25.4 6.8-33.8-3.5s-6.8-25.4 3.5-33.8C557.5 398.2 592 331.2 592 256s-34.5-142.2-88.7-186.3c-10.3-8.4-11.8-23.5-3.5-33.8s23.5-11.8 33.8-3.5zM473.1 107c43.2 35.2 70.9 88.9 70.9 149s-27.7 113.8-70.9 149c-10.3 8.4-25.4 6.8-33.8-3.5s-6.8-25.4 3.5-33.8C475.3 341.3 496 301.1 496 256s-20.7-85.3-53.2-111.8c-10.3-8.4-11.8-23.5-3.5-33.8s23.5-11.8 33.8-3.5zm-60.5 74.5C434.1 199.1 448 225.9 448 256s-13.9 56.9-35.4 74.5c-10.3 8.4-25.4 6.8-33.8-3.5s-6.8-25.4 3.5-33.8C393.1 284.4 400 271 400 256s-6.9-28.4-17.7-37.3c-10.3-8.4-11.8-23.5-3.5-33.8s23.5-11.8 33.8-3.5zM301.1 34.8C312.6 40 320 51.4 320 64V448c0 12.6-7.4 24-18.9 29.2s-25 3.1-34.4-5.3L131.8 352H64c-35.3 0-64-28.7-64-64V224c0-35.3 28.7-64 64-64h67.8L266.7 40.1c9.4-8.4 22.9-10.4 34.4-5.3z'/%3E%3C/svg%3E");width:1.25em}
 .fa-volume-xmark{--fa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 576 512'%3E%3Cpath d='M301.1 34.8C312.6 40 320 51.4 320 64V448c0 12.6-7.4 24-18.9 29.2s-25 3.1-34.4-5.3L131.8 352H64c-35.3 0-64-28.7-64-64V224c0-35.3 28.7-64 64-64h67.8L266.7 40.1c9.4-8.4 22.9-10.4 34.4-5.3zM425 167l55 55 55-55c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9l-55 55 55 55c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-55-55-55 55c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l55-55-55-55c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0z'/%3E%3C/svg%3E");width:1.125em}
 .fa-xmark{--fa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath d='M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z'/%3E%3C/svg%3E");width:0.75em}
-        /* ===== HỆ MÀU: 5 bộ, đều đạt tương phản AAA cho chữ thường =====
-           Mọi thành phần chỉ dùng biến màu, nên đổi bộ màu là đổi toàn trang. */
-        body.theme-navy-yellow { --bg:#0A1B33; --surface:#12294A; --soft:#0E2240; --text:#FFFFFF; --muted:#C8D6EC; --accent:#FFD54A; --on-accent:#0A1B33; --line:rgba(255,213,74,.45); --focus:#FFFF00; --halo:#000000; }
-        body.theme-amber-black { --bg:#0E0E10; --surface:#1B1B1F; --soft:#151518; --text:#F4F4EF; --muted:#C9C9C2; --accent:#FFC21A; --on-accent:#111111; --line:rgba(255,194,26,.45); --focus:#FFFF00; --halo:#000000; }
+        /* ===== 3 CHẾ ĐỘ HIỂN THỊ theo mức độ thị lực (độ tương phản và cỡ chữ khác nhau)
+           mode1: Mức 1, nhìn kém vừa. mode2: Mức 2, nhìn kém nặng. mode3: Mức 3-5, giọng nói và trình đọc màn hình.
+           Cỡ chữ tính theo % nên vẫn tôn trọng cài đặt cỡ chữ của thiết bị. */
+        .theme-mode1 { --bg:#0A1B33; --surface:#12294A; --soft:#0E2240; --text:#FFFFFF; --muted:#C8D6EC; --accent:#FFD54A; --on-accent:#0A1B33; --line:rgba(255,213,74,.45); --focus:#FFFF00; --halo:#000000; color-scheme: dark; }
+        .theme-mode2 { --bg:#000000; --surface:#000000; --soft:#000000; --text:#FFFF00; --muted:#FFFF00; --accent:#FFFF00; --on-accent:#000000; --line:#FFFF00; --focus:#00FFFF; --halo:#000000; color-scheme: dark; }
+        .theme-mode3 { --bg:#000000; --surface:#121212; --soft:#0A0A0A; --text:#FFFFFF; --muted:#E0E0E0; --accent:#FFFFFF; --on-accent:#000000; --line:rgba(255,255,255,.7); --focus:#FFFF00; --halo:#000000; color-scheme: dark; }
+        html[data-mode="mode1"] { font-size: 112.5%; }
+        html[data-mode="mode2"] { font-size: 137.5%; }
+        html[data-mode="mode3"] { font-size: 112.5%; }
+        body.theme-mode2 { font-weight: 600; }
+        body.theme-mode2 .btn, body.theme-mode2 .hc-btn { border-width: 4px; }
+        body.theme-mode3 .mainwrap .btn, body.theme-mode3 .mainwrap .hc-btn { min-height: 5.5rem; }
+        body.theme-mode3 .mainwrap { padding-top: 3.5rem; } /* chừa chỗ cho thanh "Đang nghe" (chế độ này luôn bật micro) */
+        .pb-cycle { white-space: nowrap; flex-shrink: 0; }
+
+        /* Bảng chọn chế độ */
+        .theme-dialog { margin: auto; width: min(42rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow-y: auto; padding: 1.25rem; background: var(--bg); color: var(--text); border: 3px solid var(--accent); border-radius: 1.25rem; }
+        .theme-dialog::backdrop { background: rgba(0,0,0,.75); }
+        .theme-dialog h2 { margin: 0 0 .25rem; font-size: 1.5rem; font-weight: 800; }
+        .theme-dialog p { margin: 0 0 1rem; color: var(--muted); }
+        .theme-grid { display: grid; gap: .75rem; grid-template-columns: minmax(0, 1fr); }
+                .theme-card { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; text-align: left; padding: 1rem; background: var(--bg); color: var(--text); border: 3px solid var(--accent); border-radius: 1rem; }
+        .theme-card .sample { font-weight: 800; }
+        .theme-card.theme-mode1 .sample { font-size: 1.35rem; }
+        .theme-card.theme-mode2 .sample { font-size: 1.85rem; }
+        .theme-card.theme-mode3 .sample { font-size: 1.35rem; }
+        .theme-card .name { font-weight: 800; background: var(--accent); color: var(--on-accent); border-radius: .5rem; padding: .2rem .6rem; }
+        .theme-card .hint { color: var(--muted); font-size: .95rem; font-weight: 600; }
+        .theme-card .picked { font-weight: 800; visibility: hidden; }
+        .theme-card[aria-pressed="true"] { border-width: 6px; padding: calc(1rem - 3px); }
+        .theme-card[aria-pressed="true"] .picked { visibility: visible; }
+        .theme-dialog .done { width: 100%; margin-top: 1rem; justify-content: center; }
 
         html { -webkit-text-size-adjust: 100%; }
-        body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; transition: background-color .2s, color .2s; }
+        body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; }
         img { max-width: 100%; height: auto; }
         h1, h2, h3, p, li, span { overflow-wrap: anywhere; }
         button { color: inherit; font-family: inherit; cursor: pointer; }
 
-        /* Vòng sáng khi chuyển ô bằng bàn phím: dày, rõ ở cả 5 bộ màu */
+        /* Vòng sáng khi chuyển ô bằng bàn phím: dày, rõ ở cả 3 chế độ */
         *:focus-visible { outline: 4px solid var(--focus) !important; outline-offset: 3px !important; box-shadow: 0 0 0 7px var(--halo) !important; }
 
         /* Vùng chạm tối thiểu 56px */
@@ -295,6 +323,20 @@
         .px-2 { padding-left: .5rem; padding-right: .5rem; } .px-3 { padding-left: .75rem; padding-right: .75rem; } .px-8 { padding-left: 2rem; padding-right: 2rem; }
         .py-1 { padding-top: .25rem; padding-bottom: .25rem; } .py-3 { padding-top: .75rem; padding-bottom: .75rem; }
         .pb-2 { padding-bottom: .5rem; }
+        /* Mức 2 trên điện thoại: chữ nội dung rất lớn, nhưng thanh phát và thanh điều hướng giữ cỡ cố định để không bị tràn */
+        @media (max-width: 767px) {
+            html[data-mode="mode2"] .pb-ctl { gap: 6px; }
+            html[data-mode="mode2"] .pb-ctl button { min-width: 0; min-height: 52px; }
+            html[data-mode="mode2"] .pb-skip, html[data-mode="mode2"] .pb-cycle { width: 52px; flex: 0 0 52px; padding: 0; }
+            html[data-mode="mode2"] .pb-play { width: 140px; min-height: 56px; }
+            html[data-mode="mode2"] .pb-title { display: none; }
+            html[data-mode] .pb-ctl { gap: 6px; }
+            html[data-mode] .pb-ctl button { min-width: 0; }
+            html[data-mode] .pb-skip, html[data-mode] .pb-cycle { width: 56px; flex: 0 0 56px; padding: 0; }
+            html[data-mode] .pb-play { width: 140px; }
+            html[data-mode="mode2"] .navbtn { min-height: 88px; font-size: 15px; gap: 4px; }
+            html[data-mode="mode2"] .navbtn .ico { font-size: 36px; height: 40px; }
+        }
         .mb-0 { margin-bottom: 0; } .mb-1 { margin-bottom: .25rem; } .mb-2 { margin-bottom: .5rem; } .mb-3 { margin-bottom: .75rem; } .mb-4 { margin-bottom: 1rem; } .mb-6 { margin-bottom: 1.5rem; }
         .mt-2 { margin-top: .5rem; } .mt-3 { margin-top: .75rem; } .mt-4 { margin-top: 1rem; }
         .ml-2 { margin-left: .5rem; } .mr-2 { margin-right: .5rem; }
@@ -328,7 +370,7 @@
         }
     </style>
 </head>
-<body class="theme-navy-yellow">
+<body class="theme-mode1">
     <a href="#main" class="skip">Bỏ qua điều hướng, tới nội dung chính</a>
 
     <!-- Vùng đọc cho trình đọc màn hình -->
@@ -347,9 +389,9 @@
                 </div>
             </div>
             <div class="topbar-actions">
-                <button id="theme-toggle-btn" onclick="toggleQuickTheme()" class="btn btn-ghost" aria-label="Đổi sang giao diện đen và vàng hổ phách" title="Đổi nhanh giữa xanh navy và vàng với đen và vàng hổ phách">
+                <button id="theme-toggle-btn" onclick="openThemePanel()" class="btn btn-ghost" aria-haspopup="dialog" aria-label="Chọn chế độ hiển thị" title="Chọn chế độ theo mức độ thị lực">
                     <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
-                    <span class="hidden sm:inline">ĐỔI MÀU</span>
+                    <span class="hidden sm:inline">CHẾ ĐỘ</span>
                 </button>
                 <button id="master-voice-btn-top" onclick="toggleVoiceControl()" class="btn" aria-pressed="false" title="Bật hoặc tắt giọng nói (Alt + V)">
                     <i class="fa-solid fa-microphone-slash" id="mic-icon-top" aria-hidden="true"></i>
@@ -552,7 +594,7 @@
                         <li><span class="cmd-say">"Dừng" / "Đọc tiếp"</span><span class="cmd-does">Tạm dừng hoặc tiếp tục đọc</span></li>
                         <li><span class="cmd-say">"Đọc chậm" / "Đọc nhanh"</span><span class="cmd-does">Đổi tốc độ đọc</span></li>
                         <li><span class="cmd-say">"Tua tới" / "Tua lùi"</span><span class="cmd-does">Nhảy 10 giây</span></li>
-                        <li><span class="cmd-say">"Đổi màu"</span><span class="cmd-does">Xanh navy hoặc đen vàng</span></li>
+                        <li><span class="cmd-say">"Đổi chế độ" / "Mức 1" / "Mức 2" / "Mức 3"</span><span class="cmd-does">Đổi chế độ hiển thị theo mức độ thị lực</span></li>
                         <li><span class="cmd-say">"Mở thư viện" / "Học liệu"</span><span class="cmd-does">Mở Kho học liệu</span></li>
                         <li><span class="cmd-say">"Trợ giúp"</span><span class="cmd-does">Nghe danh sách lệnh</span></li>
                         <li><span class="cmd-say">"Tắt giọng nói"</span><span class="cmd-does">Tắt chế độ nghe</span></li>
@@ -564,7 +606,7 @@
                     <div class="grid gap-3 sm:grid-cols-2">
                         <button onclick="processVoiceCommand('đọc biểu đồ')" class="btn btn-ghost"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i>Đọc biểu đồ</button>
                         <button onclick="processVoiceCommand('quét sách')" class="btn btn-ghost"><i class="fa-solid fa-camera" aria-hidden="true"></i>Quét sách</button>
-                        <button onclick="processVoiceCommand('đổi màu')" class="btn btn-ghost"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>Đổi màu</button>
+                        <button onclick="processVoiceCommand('đổi chế độ')" class="btn btn-ghost"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>Đổi chế độ</button>
                         <button onclick="processVoiceCommand('dừng')" class="btn btn-ghost"><i class="fa-solid fa-pause" aria-hidden="true"></i>Dừng</button>
                         <button onclick="processVoiceCommand('tua tới')" class="btn btn-ghost"><i class="fa-solid fa-rotate-right" aria-hidden="true"></i>Tua tới 10 giây</button>
                         <button onclick="processVoiceCommand('trợ giúp')" class="btn btn-ghost"><i class="fa-solid fa-circle-question" aria-hidden="true"></i>Trợ giúp</button>
@@ -626,10 +668,37 @@
     </div>
 
 
+    <!-- BẢNG CHỌN CHẾ ĐỘ HIỂN THỊ -->
+    <dialog id="theme-dialog" class="theme-dialog" aria-labelledby="theme-dialog-title">
+        <h2 id="theme-dialog-title">Chọn chế độ hiển thị</h2>
+        <p>Chọn theo mức độ thị lực, hoặc thử từng chế độ và giữ chế độ dùng thoải mái nhất.</p>
+        <div class="theme-grid">
+            <button type="button" class="theme-card theme-mode1" data-theme-choice="mode1" aria-pressed="false" onclick="setTheme('mode1')">
+                <span class="sample" aria-hidden="true">Aa Đọc thử 123</span>
+                <span class="name">Mức 1: Nhìn kém vừa</span>
+                <span class="hint">Vàng và trắng trên xanh navy, chữ lớn vừa</span>
+                <span class="picked" aria-hidden="true">✓ ĐANG DÙNG</span>
+            </button>
+            <button type="button" class="theme-card theme-mode2" data-theme-choice="mode2" aria-pressed="false" onclick="setTheme('mode2')">
+                <span class="sample" aria-hidden="true">Aa Đọc thử 123</span>
+                <span class="name">Mức 2: Nhìn kém nặng</span>
+                <span class="hint">Vàng đậm trên đen, tương phản cao nhất, chữ rất lớn, viền dày</span>
+                <span class="picked" aria-hidden="true">✓ ĐANG DÙNG</span>
+            </button>
+            <button type="button" class="theme-card theme-mode3" data-theme-choice="mode3" aria-pressed="false" onclick="setTheme('mode3')">
+                <span class="sample" aria-hidden="true">Nghe và nói</span>
+                <span class="name">Mức 3 đến 5: Giọng nói</span>
+                <span class="hint">Tự bật micro, nút rất lớn, dùng được với trình đọc màn hình</span>
+                <span class="picked" aria-hidden="true">✓ ĐANG DÙNG</span>
+            </button>
+        </div>
+        <button type="button" class="btn done" onclick="closeThemePanel()">XONG</button>
+    </dialog>
+
     <!-- CORE JAVASCRIPT: VOICE RECOGNITION & ACCESSIBILITY ENGINE -->
     <script>
         // Global Application State
-        let currentTheme = 'navy-yellow';
+        let currentTheme = 'mode1';
         let isVoiceActive = false;
         let speechRate = 1.0;
         let isPlaying = false;
@@ -966,8 +1035,8 @@
                 if (btn) btn.setAttribute('aria-pressed', 'true');
                 if (btnTop) btnTop.setAttribute('aria-pressed', 'true');
 
-                if (micIcon) micIcon.className = "fa-solid fa-microphone text-xl animate-pulse text-red-500";
-                if (micIconTop) micIconTop.className = "fa-solid fa-microphone text-xl animate-pulse text-red-500";
+                if (micIcon) micIcon.className = "fa-solid fa-microphone text-xl animate-pulse";
+                if (micIconTop) micIconTop.className = "fa-solid fa-microphone text-xl animate-pulse";
 
                 if (btnText) btnText.textContent = "TẮT GIỌNG NÓI";
 
@@ -1107,36 +1176,55 @@
             readScannedText();
         }
 
-        // --- 5 BỘ MÀU ---
-        const THEMES = ['navy-yellow', 'amber-black'];
+        // --- 3 CHẾ ĐỘ HIỂN THỊ ---
+        const THEMES = ['mode1', 'mode2', 'mode3'];
         const THEME_NAMES = {
-            'navy-yellow': 'Xanh navy và vàng',
-            'amber-black': 'Đen và vàng hổ phách'
+            'mode1': 'Mức 1, nhìn kém vừa',
+            'mode2': 'Mức 2, nhìn kém nặng',
+            'mode3': 'Mức 3 đến 5, giọng nói'
         };
-        // Nút đổi nhanh trên thanh trên: xanh navy và vàng <-> đen và vàng hổ phách
-        function toggleQuickTheme() {
-            setTheme(currentTheme === 'navy-yellow' ? 'amber-black' : 'navy-yellow');
+        const THEME_BG = { 'mode1': '#0A1B33', 'mode2': '#000000', 'mode3': '#000000' };
+
+        function openThemePanel() {
+            const d = document.getElementById('theme-dialog');
+            if (!d || d.open) return;
+            if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+            const current = d.querySelector(`[data-theme-choice="${currentTheme}"]`);
+            if (current) current.focus();
+            speakSystemFeedback(`Có 3 chế độ. Đang dùng ${THEME_NAMES[currentTheme]}.`);
         }
-        function updateQuickThemeButton() {
-            const b = document.getElementById('theme-toggle-btn');
-            if (!b) return;
-            const label = currentTheme === 'navy-yellow' ? 'Đổi sang giao diện đen và vàng hổ phách' : 'Đổi sang giao diện xanh navy và vàng';
-            b.setAttribute('aria-label', label);
-            b.title = label;
+        function closeThemePanel() {
+            const d = document.getElementById('theme-dialog');
+            if (!d) return;
+            if (d.close) d.close(); else d.removeAttribute('open');
+        }
+        // Lệnh giọng nói "đổi chế độ": chuyển lần lượt sang chế độ kế tiếp
+        function toggleQuickTheme() {
+            setTheme(THEMES[(THEMES.indexOf(currentTheme) + 1) % THEMES.length]);
         }
 
         function applyTheme(name) {
-            if (!THEMES.includes(name)) name = 'navy-yellow';
+            if (!THEMES.includes(name)) name = 'mode1';
             currentTheme = name;
+            document.documentElement.setAttribute('data-mode', name);
             document.body.className = document.body.className.replace(/theme-[\w-]+/, 'theme-' + name);
             try { localStorage.setItem('thuvien-theme', name); } catch (e) {}
-            updateQuickThemeButton();
+            document.querySelectorAll('[data-theme-choice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === name)));
             const metaTheme = document.querySelector('meta[name="theme-color"]');
-            if (metaTheme) metaTheme.setAttribute('content', name === 'amber-black' ? '#0E0E10' : '#0A1B33');
+            if (metaTheme) metaTheme.setAttribute('content', THEME_BG[name]);
         }
         function setTheme(name) {
             applyTheme(name);
-            speakSystemFeedback(`Đã chuyển giao diện: ${THEME_NAMES[currentTheme]}`);
+            let msg = `Đã chuyển chế độ: ${THEME_NAMES[currentTheme]}.`;
+            if (currentTheme === 'mode3') {
+                // Mức 3-5 điều khiển bằng giọng nói: bật micro luôn (lựa chọn của người dùng là thao tác cho phép)
+                if (!SpeechRecognition) msg += ' Trình duyệt này không nhận giọng nói. Hãy dùng trình đọc màn hình của thiết bị.';
+                else {
+                    if (!isVoiceActive) toggleVoiceControl();
+                    if (isVoiceActive) msg += ' Micro đã bật. Hãy gọi Thư viện ơi, rồi nói lệnh.';
+                }
+            }
+            speakSystemFeedback(msg);
         }
 
         // ===== ĐIỀU KHIỂN BẰNG GIỌNG NÓI =====
@@ -1185,7 +1273,10 @@
             { id: 'close_camera', phrases: ['dong camera', 'tat camera', 'thoat camera', 'dong may anh', 'huy'] },
             { id: 'read_result', phrases: ['doc ket qua', 'doc lai ket qua', 'doc lai', 'doc noi dung', 'doc trang'] },
             { id: 'library', phrases: ['mo thu vien', 'kho sach', 'hoc lieu', 'thu vien mau', 'kho hoc lieu'] },
-            { id: 'contrast', phrases: ['doi tuong phan', 'doi mau', 'doi giao dien', 'tuong phan'] },
+            { id: 'contrast', phrases: ['doi tuong phan', 'doi mau', 'doi giao dien', 'tuong phan', 'doi che do'] },
+            { id: 'theme_mode1', phrases: ['muc 1', 'muc mot', 'nhin kem vua'] },
+            { id: 'theme_mode2', phrases: ['muc 2', 'muc hai', 'nhin kem nang'] },
+            { id: 'theme_mode3', phrases: ['muc 3', 'muc ba', 'muc 4', 'muc bon', 'muc 5', 'muc nam', 'che do giong noi'] },
             { id: 'voice_off', phrases: ['tat giong noi', 'tat micro', 'tat mic', 'ngung nghe'] },
             { id: 'pause', phrases: ['tam dung', 'dung lai', 'dung', 'ngung', 'im lang'] },
             { id: 'resume', phrases: ['doc tiep', 'phat tiep', 'tiep tuc', 'bat dau doc', 'phat'] },
@@ -1207,7 +1298,7 @@
                 for (const p of cmd.phrases) {
                     let score = 0;
                     if (padded.includes(` ${p} `)) {
-                        score = 100 + p.length;
+                        score = 100 + p.length + (cmd.id.startsWith('theme_') ? 20 : 0); // nói rõ tên chế độ thì ưu tiên hơn "đổi chế độ"
                     } else if (p.includes(' ')) {
                         const ok = p.split(' ').every(w => words.some(x => x === w || (w.length >= 4 && editDistance(x, w) <= 1)));
                         if (ok) score = p.length;
@@ -1458,6 +1549,7 @@
                 case 'read_result': if (scanTabVisible()) readScannedText(); else playCurrentDescription(); break;
                 case 'library': switchTab('sample-library'); break;
                 case 'contrast': toggleQuickTheme(); break;
+                case 'theme_mode1': case 'theme_mode2': case 'theme_mode3': setTheme(id.slice(6)); break;
                 case 'pause': pauseSpeech(); break;
                 case 'resume': resumeOrPlay(); break;
                 case 'slower': stepSpeechRate(-1); break;
@@ -2174,7 +2266,18 @@
         // Hiển thị bảng dữ liệu mặc định khi mở trang
         renderChartDetails(defaultChartDetails, 'Cơ cấu dân số TP.HCM');
 
-        try { applyTheme(localStorage.getItem('thuvien-theme') || 'navy-yellow'); } catch (e) { applyTheme('navy-yellow'); }
+        try { applyTheme(localStorage.getItem('thuvien-theme') || 'mode1'); } catch (e) { applyTheme('mode1'); }
+
+        // Mở lại trang khi đang ở chế độ giọng nói: trình duyệt cần một lần chạm hoặc bấm phím mới cho bật micro
+        if (currentTheme === 'mode3') {
+            const startVoiceOnce = () => {
+                document.removeEventListener('click', startVoiceOnce);
+                document.removeEventListener('keydown', startVoiceOnce);
+                if (currentTheme === 'mode3' && !isVoiceActive && SpeechRecognition) toggleVoiceControl();
+            };
+            document.addEventListener('click', startVoiceOnce);
+            document.addEventListener('keydown', startVoiceOnce);
+        }
 
         // --- KEYBOARD SHORTCUTS FOR BLIND ACCESSIBILITY ---
         document.addEventListener('keydown', function(e) {
@@ -2190,7 +2293,9 @@
         });
 
         window.onload = function() {
-            speakSystemFeedback("Chào mừng đến với Thư viện số AI cho người khiếm thị. Hãy chọn một mục ở thanh điều hướng, hoặc bật giọng nói rồi gọi Thư viện ơi.");
+            speakSystemFeedback(currentTheme === 'mode3'
+                ? 'Chào mừng đến với Thư viện số. Chạm vào màn hình một lần để bật giọng nói.'
+                : 'Chào mừng đến với Thư viện số AI cho người khiếm thị. Hãy chọn một mục ở thanh điều hướng, hoặc bật giọng nói rồi gọi Thư viện ơi.');
         };
     </script>
 </body>
