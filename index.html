@@ -586,7 +586,7 @@
                     <ul class="cmd-list">
                         <li><span class="cmd-say">"Thư viện ơi"</span><span class="cmd-does">Từ khóa gọi, nói trước mọi lệnh</span></li>
                         <li><span class="cmd-say">"Đọc biểu đồ" / "Mô tả hình"</span><span class="cmd-does">Mở Nghe mô tả biểu đồ và đọc</span></li>
-                        <li><span class="cmd-say">"Mở hình 3.1" / "Mở bảng 1.1" / "Mở bài 3"</span><span class="cmd-does">Mở thẳng một hình, bảng hoặc bài trong kho học liệu (cũng nói được "mở biểu đồ lực lượng lao động")</span></li>
+                        <li><span class="cmd-say">"Mở hình 3.1" / "Mở bảng 1.1" / "Mở bài 3"</span><span class="cmd-does">Mở thẳng một hình, bảng hoặc bài trong kho học liệu (nói thêm tên sách khi cần, ví dụ "mở hình 3.1 Địa lí 12"; cũng nói được "mở sách Địa lí 12")</span></li>
                         <li><span class="cmd-say">"Quét sách" / "Quét chữ in"</span><span class="cmd-does">Mở camera để chụp trang sách</span></li>
                         <li><span class="cmd-say">"Chụp"</span><span class="cmd-does">Chụp khi camera đang mở (không cần gọi)</span></li>
                         <li><span class="cmd-say">"Đóng camera"</span><span class="cmd-does">Tắt camera</span></li>
@@ -1467,7 +1467,11 @@
         const numVal = t => /^\d+$/.test(t) ? t : String(NUM_WORDS[t]);
 
         // Tách yêu cầu: { type: 'bang'|'hinh'|'bai', num: '3.1' | null, words: [từ khóa] } hoặc null nếu không phải yêu cầu mở học liệu.
+        const BOOK_RE = /\b(?:(?:sach|dia li|dia ly|dia|lop) )+(muoi hai|muoi 2|12|chin|9)\b/;
         function parseLibraryRequest(norm) {
+            const bm = norm.match(BOOK_RE);
+            const book = bm ? (bm[1] === '9' || bm[1] === 'chin' ? 'dia-li-9' : 'dia-li-12') : null;
+            if (bm) norm = norm.replace(BOOK_RE, ' ').replace(/\s+/g, ' ').trim();
             const t = norm.split(' ').filter(Boolean);
             let type = null, ti = -1, kind = null;
             for (let i = 0; i < t.length; i++) {
@@ -1475,7 +1479,7 @@
                 if (t[i] === 'bai') { type = 'bai'; ti = i; break; }
                 if (t[i] === 'hinh' || (t[i] === 'bieu' && t[i + 1] === 'do') || (t[i] === 'ban' && t[i + 1] === 'do')) { type = 'hinh'; ti = i; kind = t[i] === 'bieu' ? 'bieu-do' : t[i] === 'ban' ? 'ban-do' : null; break; }
             }
-            if (!type) return null;
+            if (!type) return book ? { type: 'sach', book } : null; // "mở sách Địa lí 12"
             let j = ti + 1;
             while (j < t.length && (t[j] === 'do' || t[j] === 'anh' || t[j] === 'so')) j++;
             const nums = [];
@@ -1485,57 +1489,84 @@
             }
             const num = nums.length ? (type === 'bai' ? nums[0] : nums.join('.')) : null;
             const words = t.filter((w, i) => i !== ti && !LIB_VERBS.includes(w) && !LIB_TYPES.includes(w) && !(i >= ti && i < j) && !['cham', 'phay', 'diem', 'so'].includes(w));
-            if (!num && (type === 'bai' || !words.length)) return null; // "đọc biểu đồ" trơn vẫn là lệnh cũ
-            return { type, num, words, kind };
+            if (!num && (type === 'bai' || !words.length)) return book ? { type: 'sach', book } : null; // "đọc biểu đồ" trơn vẫn là lệnh cũ
+            return { type, num, words, kind, book };
         }
 
-        async function openLibraryByVoice(req) {
-            const meta = LIBRARY_BOOKS[0];
-            let book;
-            try { book = await fetchLibraryBook(meta); }
-            catch (e) { speakSystemFeedback('Chưa tải được học liệu. Hãy kiểm tra kết nối mạng rồi thử lại.'); return; }
-            lib.book = meta;
-
-            if (req.type === 'bai') {
-                const ls = lessonsOf(book).find(l => String(l.number) === req.num);
-                if (!ls) { speakSystemFeedback(`Không có bài ${req.num} trong ${meta.title}.`); return; }
-                switchTab('sample-library');
-                selectLibraryLesson(ls.number);
-                return;
-            }
-
+        // Tìm trong một cuốn sách. Trả về { found: [...], score }
+        function searchBook(book, req) {
+            if (req.type === 'bai') return { found: lessonsOf(book).filter(l => String(l.number) === req.num), score: 1 };
             const all = [];
             book.chapters.forEach(ch => ch.lessons.forEach(ls => ls.figures.forEach((f, i) => all.push({ f, ls, i }))));
             const prefix = req.type === 'bang' ? 'bang' : 'hinh';
             const numOf = e => { const m = normVi(e.f.label).match(/^(hinh|bang) (.+)$/); return m ? { p: m[1], n: m[2].replace(/ /g, '.') } : { p: '', n: '' }; };
-            let found = null;
-
             if (req.num) {
                 const same = all.filter(e => numOf(e).p === prefix);
-                found = same.filter(e => numOf(e).n === req.num);
+                let found = same.filter(e => numOf(e).n === req.num);
                 if (!found.length) found = same.filter(e => numOf(e).n.startsWith(req.num + '.'));
-                if (found.length > 1) {
-                    const names = found.map(e => e.f.label).join(', ');
-                    speakSystemFeedback(`Có ${found.length} mục: ${names}. Hãy nói rõ, ví dụ: mở ${found[0].f.label}.`);
-                    return;
-                }
-            } else {
-                let best = 0;
-                for (const e of all) {
-                    const cap = normVi(e.f.caption + ' ' + e.f.label).split(' ');
-                    const hit = req.words.filter(w => cap.some(c => c === w || (w.length >= 4 && editDistance(c, w) <= 1))).length;
-                    const ratio = hit / req.words.length;
-                    const score = ratio + (numOf(e).p === prefix ? 0.1 : 0) + (req.kind && e.f.kind === req.kind ? 0.2 : 0); // ưu tiên đúng loại người dùng nói
-                    if (hit && ratio >= 0.6 && score > best) { best = score; found = [e]; }
-                }
+                return { found, score: 1 };
             }
-            if (!found || !found.length) {
-                speakSystemFeedback('Mình không tìm thấy hình đó. Hãy nói: mở hình, rồi số hình, ví dụ mở hình 3 chấm 1.');
+            let best = 0, found = [];
+            for (const e of all) {
+                const cap = normVi(e.f.caption + ' ' + e.f.label).split(' ');
+                const hit = req.words.filter(w => cap.some(c => c === w || (w.length >= 4 && editDistance(c, w) <= 1))).length;
+                const ratio = hit / req.words.length;
+                const score = ratio + (numOf(e).p === prefix ? 0.1 : 0) + (req.kind && e.f.kind === req.kind ? 0.2 : 0); // ưu tiên đúng loại người dùng nói
+                if (hit && ratio >= 0.6 && score > best) { best = score; found = [e]; }
+            }
+            return { found, score: best };
+        }
+
+        async function openLibraryByVoice(req) {
+            const metas = req.book ? LIBRARY_BOOKS.filter(m => m.id === req.book) : LIBRARY_BOOKS;
+            let books;
+            try { books = await Promise.all(metas.map(async meta => ({ meta, book: await fetchLibraryBook(meta) }))); }
+            catch (e) { speakSystemFeedback('Chưa tải được học liệu. Hãy kiểm tra kết nối mạng rồi thử lại.'); return; }
+
+            if (req.type === 'sach') {
+                lib.level = 'books';
+                switchTab('sample-library');
+                selectLibraryBook(metas[0]);
                 return;
             }
-            const e = found[0];
+
+            const openId = (lib.book && lib.level !== 'books') ? lib.book.id : null; // cuốn đang mở được ưu tiên
+            const hits = books.map(b => Object.assign({}, b, searchBook(b.book, req))).filter(h => h.found.length);
+            let pick = null;
+            if (req.type !== 'bai' && !req.num) {
+                const rank = h => h.score + (h.meta.id === openId ? 0.05 : 0);
+                pick = hits.reduce((a, h) => (!a || rank(h) > rank(a)) ? h : a, null);
+            } else {
+                pick = hits.find(h => h.meta.id === openId) || (hits.length === 1 ? hits[0] : null);
+            }
+            if (!pick && hits.length > 1) {
+                const what = req.type === 'bai' ? `bài ${req.num}` : `${req.type === 'bang' ? 'bảng' : 'hình'} ${req.num.replace(/\./g, ' chấm ')}`;
+                speakSystemFeedback(`Có ${what} trong cả ${hits.map(h => h.meta.title).join(' và ')}. Hãy nói rõ, ví dụ: mở ${what} ${hits[hits.length - 1].meta.title}.`);
+                return;
+            }
+            if (!pick) {
+                speakSystemFeedback(req.type === 'bai'
+                    ? `Không có bài ${req.num} trong kho học liệu.`
+                    : 'Mình không tìm thấy hình đó. Hãy nói: mở hình, rồi số hình, ví dụ mở hình 3 chấm 1.');
+                return;
+            }
+
+            if (req.type === 'bai') {
+                lib.book = pick.meta;
+                lib.level = 'lessons';
+                switchTab('sample-library');
+                selectLibraryLesson(pick.found[0].number);
+                return;
+            }
+            if (pick.found.length > 1) {
+                const names = pick.found.map(e => e.f.label).join(', ');
+                speakSystemFeedback(`Có ${pick.found.length} mục: ${names}. Hãy nói rõ, ví dụ: mở ${pick.found[0].f.label}.`);
+                return;
+            }
+            const e = pick.found[0];
+            lib.book = pick.meta;
             lib.lesson = e.ls.number; lib.idx.lessons = e.ls.number - 1; lib.idx.figures = e.i; lib.level = 'figures';
-            openLibraryFigure(e.f, e.ls, book);
+            openLibraryFigure(e.f, e.ls, pick.book);
         }
 
         // Thực hiện một ý định
@@ -1661,7 +1692,8 @@
         // ===== KHO HỌC LIỆU: sách -> bài -> hình/bảng/biểu đồ -> nghe =====
         // Dữ liệu nằm ở file riêng (hoc-lieu/*.json), chỉ tải khi người dùng chọn sách.
         const LIBRARY_BOOKS = [
-            { id: 'dia-li-9', file: 'hoc-lieu/dia-li-9.json', title: 'Địa lí 9', desc: 'Sách Lịch sử và Địa lí 9, phần Địa lí. Nghe mô tả hình, bảng, biểu đồ và bản đồ của từng bài.' }
+            { id: 'dia-li-9', file: 'hoc-lieu/dia-li-9.json', title: 'Địa lí 9', desc: 'Sách Lịch sử và Địa lí 9, phần Địa lí. Nghe mô tả hình, bảng, biểu đồ và bản đồ của từng bài.' },
+            { id: 'dia-li-12', file: 'hoc-lieu/dia-li-12.json', title: 'Địa lí 12', desc: 'Sách Địa lí 12, từ Bài 1 đến Bài 20. Nghe mô tả hình, bảng, biểu đồ và bản đồ của từng bài.' }
         ];
         const FIG_KIND = { 'bang': 'Bảng số liệu', 'bieu-do': 'Biểu đồ', 'ban-do': 'Bản đồ', 'hinh-anh': 'Hình ảnh', 'so-do': 'Sơ đồ' };
         const FIG_ICON = { 'bang': 'fa-table', 'bieu-do': 'fa-chart-column', 'ban-do': 'fa-map', 'hinh-anh': 'fa-image', 'so-do': 'fa-diagram-project' };
@@ -1810,7 +1842,7 @@
                 book.chapters.forEach(ch => ch.lessons.forEach(ls => flat.push({ ch, ls })));
                 const items = flat.map(({ ch, ls }, i) => {
                     const n = ls.figures.length;
-                    const figText = n ? `${n} hình, bảng hoặc biểu đồ` : 'Bài thực hành, không có hình để mô tả';
+                    const figText = n ? `${n} hình, bảng hoặc biểu đồ` : 'Không có hình để mô tả';
                     return {
                         top: `Chương ${ch.number}. ${ch.title}`, badge: String(ls.number), wide: true, title: `Bài ${ls.number}. ${ls.title}`, sub: figText, cta: 'CHẠM ĐỂ MỞ BÀI',
                         aria: `Bài ${ls.number}. ${ls.title}. ${figText}. Chương ${ch.number}, ${ch.title}. Bấm đúp để mở.`,
@@ -1841,7 +1873,7 @@
                     carousel = libCarousel(items, lib.idx.figures, 'Danh sách hình, bảng và biểu đồ', i => { lib.idx.figures = i; });
                     view.appendChild(carousel);
                 } else {
-                    view.appendChild(libEl('p', 'lead', 'Bài này là bài thực hành, không có hình, bảng hay biểu đồ cần mô tả. Em có thể nghe mục tiêu của bài.'));
+                    view.appendChild(libEl('p', 'lead', 'Bài này không có hình, bảng hay biểu đồ cần mô tả. Em có thể nghe mục tiêu của bài.'));
                     const b = libEl('button', 'btn');
                     b.type = 'button';
                     b.innerHTML = '<i class="fa-solid fa-volume-high" aria-hidden="true"></i>NGHE MỤC TIÊU BÀI HỌC';
@@ -1866,6 +1898,7 @@
         }
 
         async function selectLibraryBook(meta) {
+            if (!lib.book || lib.book.id !== meta.id) { lib.idx.lessons = 0; lib.idx.figures = 0; lib.level = 'books'; }
             lib.book = meta;
             const view = document.getElementById('lib-view');
             if (!libCache[meta.id]) {
@@ -1905,7 +1938,7 @@
             renderLibrary(true);
             speakSystemFeedback(ls.figures.length
                 ? `Bài ${ls.number}, ${ls.title}. Có ${ls.figures.length} hình, bảng hoặc biểu đồ. Hãy lướt ngang để nghe từng hình, chạm vào hình để nghe mô tả.`
-                : `Bài ${ls.number}, ${ls.title}. Đây là bài thực hành, không có hình để mô tả.`);
+                : `Bài ${ls.number}, ${ls.title}. Bài này không có hình để mô tả.`);
         }
 
         // Đưa một hình trong sách vào màn hình nghe mô tả rồi đọc luôn

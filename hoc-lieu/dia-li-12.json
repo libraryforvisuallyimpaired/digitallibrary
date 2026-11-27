@@ -1,0 +1,2218 @@
+{
+   "chapters" : [
+      {
+         "lessons" : [
+            {
+               "figures" : [
+                  {
+                     "caption" : "Bản đồ hành chính Việt Nam năm 2025",
+                     "id" : "bai-01-hinh-1-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-01-hinh-1-1.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 1.1",
+                     "page" : 6,
+                     "pedagogy" : "Em hãy ghi nhớ vị trí của tỉnh, thành phố mình đang sống, các nước láng giềng và hai quần đảo Hoàng Sa, Trường Sa.",
+                     "summary" : "Bản đồ Việt Nam tô mỗi tỉnh, thành phố một màu, thủ đô Hà Nội đánh dấu ngôi sao đỏ. Việt Nam trải dài từ bắc xuống nam, giáp Trung Quốc ở phía bắc, giáp Lào và Cam-pu-chia ở phía tây, phía đông là Biển Đông, phía tây nam là vịnh Thái Lan. Kinh tuyến và vĩ tuyến trên bản đồ từ khoảng 104 đến 116 độ Đông, từ khoảng 4 độ Bắc đến chí tuyến Bắc. Đọc từ bắc vào nam, phía bắc có Lai Châu, Điện Biên, Sơn La, Lào Cai, Tuyên Quang, Cao Bằng, Lạng Sơn, Thái Nguyên, Phú Thọ, Bắc Ninh, Quảng Ninh, Hà Nội, Hải Phòng, Hưng Yên, Ninh Bình. Miền Trung và Tây Nguyên có Thanh Hóa, Nghệ An, Hà Tĩnh, Quảng Trị, Huế, Đà Nẵng, Quảng Ngãi, Gia Lai, Đắk Lắk, Khánh Hòa, Lâm Đồng. Phía nam có Đồng Nai, Tây Ninh, Thành phố Hồ Chí Minh, Đồng Tháp, Vĩnh Long, An Giang, Cần Thơ, Cà Mau. Ngoài khơi, quần đảo Hoàng Sa thuộc thành phố Đà Nẵng, quần đảo Trường Sa thuộc tỉnh Khánh Hòa. Bản đồ nhỏ ở góc trên bên phải cho thấy vị trí Việt Nam trong Đông Nam Á."
+                  },
+                  {
+                     "caption" : "Sơ đồ mặt cắt khái quát các vùng biển Việt Nam (theo Luật Biển Việt Nam năm 2012)",
+                     "id" : "bai-01-hinh-1-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-01-hinh-1-2.jpg",
+                     "kind" : "so-do",
+                     "label" : "Hình 1.2",
+                     "page" : 7,
+                     "pedagogy" : "Ranh giới ngoài của lãnh hải là biên giới quốc gia trên biển của Việt Nam.",
+                     "summary" : "Sơ đồ cắt ngang từ đất liền ra biển, đọc từ trái sang phải. Đầu tiên là đất liền, tiếp theo là nội thủy, nằm phía trong đường cơ sở. Từ đường cơ sở ra biển là lãnh hải rộng 12 hải lí. Ngoài lãnh hải là vùng tiếp giáp lãnh hải rộng thêm 12 hải lí. Vùng đặc quyền kinh tế nằm ngoài lãnh hải, kéo ra đến giới hạn 200 hải lí tính từ đường cơ sở. Dưới đáy biển là thềm lục địa, kéo đến mép ngoài rìa lục địa, nơi đáy biển dốc xuống. Một hải lí bằng 1852 mét.",
+                     "table" : {
+                        "headers" : [
+                           "Vùng biển",
+                           "Giới hạn"
+                        ],
+                        "rows" : [
+                           [
+                              "Nội thủy",
+                              "Phía trong đường cơ sở"
+                           ],
+                           [
+                              "Lãnh hải",
+                              "12 hải lí tính từ đường cơ sở"
+                           ],
+                           [
+                              "Vùng tiếp giáp lãnh hải",
+                              "12 hải lí tính từ ranh giới ngoài của lãnh hải"
+                           ],
+                           [
+                              "Vùng đặc quyền kinh tế",
+                              "Hợp với lãnh hải rộng 200 hải lí tính từ đường cơ sở"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Xác định được đặc điểm vị trí địa lí, phạm vi lãnh thổ Việt Nam và các tỉnh, thành phố trên bản đồ.",
+                  "Phân tích được ảnh hưởng của vị trí địa lí, phạm vi lãnh thổ đến tự nhiên, kinh tế - xã hội và quốc phòng, an ninh."
+               ],
+               "number" : 1,
+               "page" : 5,
+               "title" : "Vị trí địa lí và phạm vi lãnh thổ"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Nhiệt độ trung bình năm và tổng số giờ nắng năm ở một số trạm khí tượng",
+                     "id" : "bai-02-bang-2-1",
+                     "kind" : "bang",
+                     "label" : "Bảng 2.1",
+                     "page" : 10,
+                     "pedagogy" : "Nhiệt độ trung bình năm đều trên 20 độ C và tăng dần từ bắc vào nam. Đây là biểu hiện của tính chất nhiệt đới.",
+                     "summary" : "Bảng cho biết nhiệt độ trung bình năm và số giờ nắng ở năm trạm, xếp từ bắc vào nam. Nhiệt độ tăng dần từ 21,3 độ C ở Lạng Sơn lên 27,1 độ C ở Quy Nhơn và Cà Mau. Số giờ nắng cao nhất ở Quy Nhơn, 2445 giờ, thấp nhất ở Láng, Hà Nội, 1489 giờ. Nguồn: Quy chuẩn kĩ thuật quốc gia về số liệu điều kiện tự nhiên dùng trong xây dựng năm 2022.",
+                     "table" : {
+                        "headers" : [
+                           "Trạm khí tượng",
+                           "Nhiệt độ trung bình năm",
+                           "Tổng số giờ nắng năm"
+                        ],
+                        "rows" : [
+                           [
+                              "Lạng Sơn (Lạng Sơn)",
+                              "21,3 độ C",
+                              "1561 giờ"
+                           ],
+                           [
+                              "Láng (Hà Nội)",
+                              "23,9 độ C",
+                              "1489 giờ"
+                           ],
+                           [
+                              "Huế (Huế)",
+                              "25,1 độ C",
+                              "1916 giờ"
+                           ],
+                           [
+                              "Quy Nhơn (Gia Lai)",
+                              "27,1 độ C",
+                              "2445 giờ"
+                           ],
+                           [
+                              "Cà Mau (Cà Mau)",
+                              "27,1 độ C",
+                              "2186 giờ"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Tổng lượng mưa năm và độ ẩm tương đối của không khí trung bình năm ở một số trạm khí tượng",
+                     "id" : "bai-02-bang-2-2",
+                     "kind" : "bang",
+                     "label" : "Bảng 2.2",
+                     "page" : 11,
+                     "pedagogy" : "Lượng mưa lớn và độ ẩm cao là biểu hiện của tính chất ẩm.",
+                     "summary" : "Bảng cho biết lượng mưa và độ ẩm ở bốn trạm. Huế mưa nhiều nhất, 2936 mi-li-mét; Lạng Sơn mưa ít nhất, 1318 mi-li-mét. Độ ẩm ở cả bốn trạm đều cao, từ 81% đến 84%. Nguồn: Quy chuẩn kĩ thuật quốc gia về số liệu điều kiện tự nhiên dùng trong xây dựng năm 2022.",
+                     "table" : {
+                        "headers" : [
+                           "Trạm khí tượng",
+                           "Tổng lượng mưa năm",
+                           "Độ ẩm tương đối trung bình năm"
+                        ],
+                        "rows" : [
+                           [
+                              "Lạng Sơn (Lạng Sơn)",
+                              "1318 mm",
+                              "83%"
+                           ],
+                           [
+                              "Láng (Hà Nội)",
+                              "1670 mm",
+                              "81%"
+                           ],
+                           [
+                              "Huế (Huế)",
+                              "2936 mm",
+                              "84%"
+                           ],
+                           [
+                              "Cà Mau (Cà Mau)",
+                              "2394 mm",
+                              "83%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Gió mùa mùa đông ở khu vực Đông Nam Á",
+                     "id" : "bai-02-hinh-2-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-02-hinh-2-1.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 2.1",
+                     "page" : 11,
+                     "pedagogy" : "Gió mùa Đông Bắc từ áp cao Xi-bia hoạt động từ tháng 11 đến tháng 4 năm sau, tạo nên mùa đông lạnh ở miền Bắc.",
+                     "summary" : "Bản đồ châu Á, Ấn Độ Dương và Thái Bình Dương vào mùa đông. Màu cam là vùng áp cao, màu xanh là vùng áp thấp, mũi tên xanh dương là hướng gió. Áp cao Xi-bia ở phía bắc lục địa châu Á rất mạnh, trị số khoảng 1030 mi-li-ba. Gió từ áp cao này tỏa ra nhiều phía, trong đó có luồng thổi xuống phía nam và đông nam, qua Việt Nam theo hướng đông bắc. Các áp thấp gồm A-lê-út ở bắc Thái Bình Dương, Ô-xtrây-li-a và vùng xích đạo. Ở nam Ấn Độ Dương có một áp cao."
+                  },
+                  {
+                     "caption" : "Gió mùa mùa hạ ở khu vực Đông Nam Á",
+                     "id" : "bai-02-hinh-2-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-02-hinh-2-2.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 2.2",
+                     "page" : 12,
+                     "pedagogy" : "Mùa hạ, từ tháng 5 đến tháng 10, gió hướng tây nam đem mưa lớn cho Nam Bộ và Tây Nguyên, và gây gió phơn khô nóng ở đồng bằng ven biển Trung Bộ.",
+                     "summary" : "Bản đồ cùng khu vực vào mùa hạ, mũi tên màu hồng là hướng gió. Lục địa châu Á lúc này là vùng áp thấp rộng, tâm là áp thấp I-ran và Mi-an-ma, trị số khoảng 1000 mi-li-ba. Ở bán cầu Nam có áp cao nam Ấn Độ Dương và áp cao Ô-xtrây-li-a, trị số khoảng 1020 mi-li-ba. Gió từ bán cầu Nam vượt xích đạo rồi chuyển hướng, thổi vào Đông Nam Á theo hướng tây nam. Từ Thái Bình Dương cũng có gió thổi vào lục địa."
+                  },
+                  {
+                     "caption" : "Bản đồ khí hậu Việt Nam",
+                     "id" : "bai-02-hinh-2-3",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-02-hinh-2-3.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 2.3",
+                     "page" : 13,
+                     "pedagogy" : "Em hãy so sánh một trạm ở miền Bắc với một trạm ở miền Nam: miền Bắc có mùa đông lạnh, nhiệt độ thay đổi nhiều trong năm; miền Nam nóng quanh năm.",
+                     "summary" : "Bản đồ chia Việt Nam thành miền khí hậu phía Bắc, tô màu xanh, và miền khí hậu phía Nam, tô màu hồng. Ranh giới hai miền ở khoảng vĩ tuyến 16 độ Bắc, phía nam Huế. Mũi tên xanh là gió mùa đông, thổi từ hướng đông bắc. Mũi tên đỏ là gió mùa hạ, chủ yếu từ hướng tây nam, riêng ở vịnh Bắc Bộ thổi từ hướng đông nam vào. Mũi tên đỏ nhỏ ở sườn phía đông dãy núi giáp Lào là gió Tây khô nóng. Mũi tên rỗng màu trắng là đường đi của bão từ Biển Đông, ghi theo tháng từ tháng 6 đến tháng 12, thời gian bão chậm dần từ bắc vào nam. Bản đồ có biểu đồ nhiệt độ và lượng mưa của nhiều trạm: Sa Pa, Lạng Sơn, Láng, Thanh Hóa, Đồng Hới, Huế, Hoàng Sa, Quy Nhơn, Đà Lạt, Tân Sơn Hòa, Cà Mau và Trường Sa. Bảng dưới đây ghi số liệu các trạm đọc được rõ.",
+                     "table" : {
+                        "headers" : [
+                           "Trạm",
+                           "Nhiệt độ trung bình năm",
+                           "Lượng mưa trung bình năm"
+                        ],
+                        "rows" : [
+                           [
+                              "Lạng Sơn",
+                              "21,3 độ C",
+                              "1318 mm"
+                           ],
+                           [
+                              "Láng",
+                              "23,9 độ C",
+                              "1670 mm"
+                           ],
+                           [
+                              "Thanh Hóa",
+                              "23,7 độ C",
+                              "1711 mm"
+                           ],
+                           [
+                              "Huế",
+                              "25,1 độ C",
+                              "2936 mm"
+                           ],
+                           [
+                              "Quy Nhơn",
+                              "27,1 độ C",
+                              "1852 mm"
+                           ],
+                           [
+                              "Tân Sơn Hòa",
+                              "27,1 độ C",
+                              "1931 mm"
+                           ],
+                           [
+                              "Cà Mau",
+                              "27,1 độ C",
+                              "2394 mm"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Địa hình các-xtơ ở Quảng Trị",
+                     "id" : "bai-02-hinh-2-4",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-02-hinh-2-4.jpg",
+                     "kind" : "hinh-anh",
+                     "label" : "Hình 2.4",
+                     "page" : 14,
+                     "pedagogy" : "Khí hậu nóng ẩm làm đá vôi bị hòa tan mạnh, tạo nên hang động và địa hình các-xtơ.",
+                     "summary" : "Ảnh chụp bên trong một hang động đá vôi rộng. Trần và vách hang có nhiều khối thạch nhũ rủ xuống, ở giữa là một cột đá lớn. Dưới đáy hang có vũng nước phẳng phản chiếu ánh sáng và bãi cát."
+                  }
+               ],
+               "goals" : [
+                  "Trình bày được các biểu hiện của thiên nhiên nhiệt đới ẩm gió mùa thông qua khí hậu và các thành phần tự nhiên khác.",
+                  "Phân tích được ảnh hưởng của thiên nhiên nhiệt đới ẩm gió mùa đến sản xuất và đời sống.",
+                  "Sử dụng được bản đồ, số liệu thống kê để trình bày đặc điểm thiên nhiên nhiệt đới ẩm gió mùa."
+               ],
+               "number" : 2,
+               "page" : 10,
+               "title" : "Thiên nhiên nhiệt đới ẩm gió mùa"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Bản đồ địa lí tự nhiên Việt Nam",
+                     "id" : "bai-03-hinh-3-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-03-hinh-3-1.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 3.1",
+                     "page" : 18,
+                     "pedagogy" : "Em hãy nhận ra ba nét chính: đồi núi chiếm phần lớn diện tích, đồng bằng nằm ở hai đầu và ven biển, vùng biển rộng lớn ở phía đông.",
+                     "summary" : "Bản đồ dùng màu để chỉ độ cao: xanh lá là đồng bằng thấp, vàng là đồi và núi thấp, nâu cam là núi cao; ngoài biển, màu xanh càng đậm thì càng sâu. Núi cao tập trung ở phía bắc và tây bắc. Dãy Trường Sơn Bắc chạy dọc biên giới với Lào, tiếp theo về phía nam là Trường Sơn Nam với các cao nguyên Kon Tum, Đắk Lắk, Lâm Viên. Hai đồng bằng lớn là Đồng bằng sông Hồng ở phía bắc và Đồng bằng sông Cửu Long ở phía nam. Mũi tên đỏ chỉ gió mùa hạ và dòng biển mùa hạ, mũi tên xanh chỉ gió mùa đông và dòng biển mùa đông. Các ký hiệu thể hiện khoáng sản như than đá ở Quảng Ninh, dầu mỏ và khí tự nhiên ở thềm lục địa phía nam, cùng các loại rừng."
+                  },
+                  {
+                     "caption" : "Bản đồ tự nhiên miền Bắc và Đông Bắc Bắc Bộ",
+                     "id" : "bai-03-hinh-3-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-03-hinh-3-2.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 3.2",
+                     "page" : 21,
+                     "pedagogy" : "Hướng vòng cung của núi giúp gió mùa Đông Bắc dễ xâm nhập, nên miền này có mùa đông lạnh nhất nước ta.",
+                     "summary" : "Bản đồ miền Bắc và Đông Bắc Bắc Bộ. Ranh giới phía tây và tây nam, đường nét đứt màu hồng, chạy dọc theo sông Hồng và rìa đồng bằng. Phía bắc cao hơn, có cao nguyên đá Đồng Văn, núi Tây Côn Lĩnh cao 2419 mét, núi Kiều Liêu Ti cao 2402 mét, núi Phu Tha Ca cao 2274 mét. Các cánh cung núi gồm Sông Gâm, Ngân Sơn, Bắc Sơn và Đông Triều. Phía nam là Đồng bằng sông Hồng thấp và bằng phẳng. Phía đông là vịnh Bắc Bộ, vịnh Hạ Long và nhiều đảo. Khoáng sản có than đá ở Quảng Ninh và Thái Nguyên, sắt, thiếc, man-gan, đá vôi. Mũi tên xanh từ đông bắc là gió mùa đông, mũi tên đỏ từ đông nam là gió mùa hạ."
+                  },
+                  {
+                     "caption" : "Bản đồ tự nhiên miền Tây Bắc và Bắc Trung Bộ",
+                     "id" : "bai-03-hinh-3-3",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-03-hinh-3-3.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 3.3",
+                     "page" : 23,
+                     "pedagogy" : "Đây là miền duy nhất có đầy đủ ba đai cao. Dãy Hoàng Liên Sơn chắn bớt gió mùa Đông Bắc nên mùa đông ở Tây Bắc ấm và ngắn hơn Đông Bắc.",
+                     "summary" : "Bản đồ kéo dài từ biên giới phía tây bắc xuống đến dãy Bạch Mã. Địa hình núi cao nhất nước ta, hướng chính là tây bắc - đông nam. Dãy Hoàng Liên Sơn có đỉnh Phan-xi-păng cao 3147 mét và núi Phu Luông cao 2985 mét. Dọc biên giới phía tây bắc có dãy Pu Đen Đinh và Pu Sam Sao. Ở giữa là cao nguyên Sơn La và Mộc Châu. Phía nam là dãy Trường Sơn Bắc với các dãy đâm ngang như Hoành Sơn, Bạch Mã. Đồng bằng ven biển hẹp, ở Thanh Hóa và Nghệ An rộng hơn. Mũi tên đỏ từ phía tây là gió mùa hạ và gió Tây khô nóng, mũi tên xanh là gió mùa đông. Khoáng sản có sắt, a-pa-tít, đất hiếm, đồng, crôm, thiếc, đá vôi."
+                  },
+                  {
+                     "caption" : "Bản đồ tự nhiên miền Nam Trung Bộ và Nam Bộ",
+                     "id" : "bai-03-hinh-3-4",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-03-hinh-3-4.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 3.4",
+                     "page" : 25,
+                     "pedagogy" : "Miền này có khí hậu cận xích đạo gió mùa, nóng quanh năm với mùa mưa và mùa khô rõ rệt.",
+                     "summary" : "Bản đồ từ dãy Bạch Mã trở vào nam. Phía tây của Nam Trung Bộ là dãy Trường Sơn Nam với núi Ngọc Linh cao 2598 mét và các cao nguyên Kon Tum, Pleiku, Đắk Lắk, Mơ Nông, Lâm Viên, Di Linh. Dải đồng bằng ven biển hẹp, bị các nhánh núi chia cắt, bờ biển có nhiều mũi đất, vịnh và đảo. Phía nam là Đồng bằng sông Cửu Long rộng, thấp, nhiều sông rạch và rừng ngập mặn. Ngoài khơi phía đông nam có các mỏ dầu và khí như Bạch Hổ, Rồng, Đại Hùng. Trên cao nguyên có bô-xít. Mũi tên đỏ từ tây nam là gió mùa hạ. Bản đồ thể hiện nhiều vườn quốc gia và các loài động vật như voi, bò tót, yến."
+                  }
+               ],
+               "goals" : [
+                  "Chứng minh được sự phân hóa đa dạng của thiên nhiên Việt Nam theo bắc - nam, đông - tây, độ cao.",
+                  "Trình bày được đặc điểm tự nhiên của ba miền: Bắc và Đông Bắc Bắc Bộ, Tây Bắc và Bắc Trung Bộ, Nam Trung Bộ và Nam Bộ.",
+                  "Phân tích được ảnh hưởng của sự phân hóa đa dạng thiên nhiên đến phát triển kinh tế - xã hội đất nước.",
+                  "Sử dụng được bản đồ, số liệu thống kê để chứng minh sự phân hóa đa dạng của thiên nhiên nước ta."
+               ],
+               "number" : 3,
+               "page" : 17,
+               "title" : "Sự phân hóa đa dạng của thiên nhiên"
+            },
+            {
+               "figures" : [],
+               "goals" : [
+                  "Thu thập tài liệu, trình bày được báo cáo về sự phân hóa tự nhiên Việt Nam."
+               ],
+               "number" : 4,
+               "page" : 27,
+               "title" : "Thực hành: Viết báo cáo về sự phân hóa tự nhiên Việt Nam"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Diện tích rừng của nước ta giai đoạn 1943 – 2024",
+                     "id" : "bai-05-bang-5",
+                     "kind" : "bang",
+                     "label" : "Bảng 5",
+                     "page" : 29,
+                     "pedagogy" : "Tổng diện tích rừng tăng chủ yếu nhờ trồng rừng, còn rừng tự nhiên vẫn giảm.",
+                     "summary" : "Bảng cho biết diện tích rừng ở các năm 1943, 2010, 2015 và 2024, đơn vị triệu héc-ta. Tổng diện tích rừng giảm từ 14,3 xuống 13,4 vào năm 2010, rồi tăng lên 14,9 vào năm 2024. Rừng tự nhiên giảm liên tục từ 14,3 xuống 10,1. Rừng trồng tăng từ 0 lên 4,8. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Tổng diện tích",
+                           "Diện tích rừng tự nhiên",
+                           "Diện tích rừng trồng"
+                        ],
+                        "rows" : [
+                           [
+                              "1943",
+                              "14,3 triệu ha",
+                              "14,3 triệu ha",
+                              "0 ha"
+                           ],
+                           [
+                              "2010",
+                              "13,4 triệu ha",
+                              "10,3 triệu ha",
+                              "3,1 triệu ha"
+                           ],
+                           [
+                              "2015",
+                              "14,1 triệu ha",
+                              "10,2 triệu ha",
+                              "3,9 triệu ha"
+                           ],
+                           [
+                              "2024",
+                              "14,9 triệu ha",
+                              "10,1 triệu ha",
+                              "4,8 triệu ha"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Kênh bị cạn nước vào mùa khô ở Đồng Tháp",
+                     "id" : "bai-05-hinh-5",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-05-hinh-5.jpg",
+                     "kind" : "hinh-anh",
+                     "label" : "Hình 5",
+                     "page" : 30,
+                     "pedagogy" : "Thiếu nước ngọt vào mùa khô ở Đồng bằng sông Cửu Long ảnh hưởng đến sinh hoạt và sản xuất.",
+                     "summary" : "Ảnh chụp một con kênh gần như cạn khô. Đáy kênh đất nứt nẻ thành nhiều mảng, chỉ còn rất ít nước. Hai bên bờ có cây xanh và dừa nước."
+                  }
+               ],
+               "goals" : [
+                  "Trình bày và giải thích được sự suy giảm các loại tài nguyên thiên nhiên ở nước ta.",
+                  "Nêu được một số giải pháp sử dụng hợp lí tài nguyên thiên nhiên ở nước ta.",
+                  "Chứng minh và giải thích được hiện trạng ô nhiễm môi trường ở Việt Nam.",
+                  "Nêu được các giải pháp bảo vệ môi trường."
+               ],
+               "number" : 5,
+               "page" : 28,
+               "title" : "Vấn đề sử dụng hợp lí tài nguyên thiên nhiên và bảo vệ môi trường"
+            },
+            {
+               "figures" : [],
+               "goals" : [
+                  "Viết được đoạn văn ngắn tuyên truyền mọi người trong cộng đồng tham gia vào việc sử dụng hợp lí tài nguyên thiên nhiên hoặc bảo vệ môi trường ở địa phương."
+               ],
+               "number" : 6,
+               "page" : 33,
+               "title" : "Thực hành: Tuyên truyền sử dụng hợp lí tài nguyên thiên nhiên hoặc bảo vệ môi trường ở địa phương"
+            }
+         ],
+         "number" : 1,
+         "title" : "Địa lí tự nhiên"
+      },
+      {
+         "lessons" : [
+            {
+               "figures" : [
+                  {
+                     "caption" : "Quy mô dân số và tỉ lệ tăng dân số của nước ta giai đoạn 1979 – 2024",
+                     "id" : "bai-07-hinh-7-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-07-hinh-7-1.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 7.1",
+                     "page" : 34,
+                     "pedagogy" : "Tỉ lệ tăng dân số giảm nhưng quy mô vẫn tăng vì dân số nước ta đông.",
+                     "summary" : "Biểu đồ kết hợp: cột thể hiện quy mô dân số, đơn vị triệu người; đường thể hiện tỉ lệ tăng dân số, đơn vị phần trăm. Các cột cao dần đều từ 1979 đến 2024, dân số tăng từ 52,7 lên 101,3 triệu người. Đường tỉ lệ tăng đi xuống: từ 2,16% năm 1979 còn 1,03% năm 2024, riêng năm 2019 nhích lên 1,15%. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Quy mô dân số",
+                           "Tỉ lệ tăng dân số"
+                        ],
+                        "rows" : [
+                           [
+                              "1979",
+                              "52,7 triệu người",
+                              "2,16%"
+                           ],
+                           [
+                              "1989",
+                              "64,4 triệu người",
+                              "2,10%"
+                           ],
+                           [
+                              "1999",
+                              "76,5 triệu người",
+                              "1,51%"
+                           ],
+                           [
+                              "2009",
+                              "86,0 triệu người",
+                              "1,06%"
+                           ],
+                           [
+                              "2019",
+                              "96,5 triệu người",
+                              "1,15%"
+                           ],
+                           [
+                              "2024",
+                              "101,3 triệu người",
+                              "1,03%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Cơ cấu dân số theo nhóm tuổi của nước ta giai đoạn 1999 – 2024",
+                     "id" : "bai-07-bang-7",
+                     "kind" : "bang",
+                     "label" : "Bảng 7",
+                     "page" : 35,
+                     "pedagogy" : "Nước ta đang có cơ cấu dân số vàng và cũng bước vào thời kì già hóa dân số.",
+                     "summary" : "Bảng cho biết tỉ lệ ba nhóm tuổi qua bốn mốc năm, đơn vị phần trăm. Nhóm dưới 15 tuổi giảm từ 33,1% xuống 23,3%. Nhóm từ 15 đến 64 tuổi chiếm cao nhất, từ 61,1% đến 69,1%. Nhóm từ 65 tuổi trở lên tăng đều từ 5,8% lên 9,3%. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Dưới 15 tuổi",
+                           "Từ 15 đến 64 tuổi",
+                           "Từ 65 tuổi trở lên"
+                        ],
+                        "rows" : [
+                           [
+                              "1999",
+                              "33,1%",
+                              "61,1%",
+                              "5,8%"
+                           ],
+                           [
+                              "2009",
+                              "24,5%",
+                              "69,1%",
+                              "6,4%"
+                           ],
+                           [
+                              "2019",
+                              "24,3%",
+                              "68,0%",
+                              "7,7%"
+                           ],
+                           [
+                              "2024",
+                              "23,3%",
+                              "67,4%",
+                              "9,3%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Bản đồ dân số Việt Nam năm 2024",
+                     "id" : "bai-07-hinh-7-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-07-hinh-7-2.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 7.2",
+                     "page" : 36,
+                     "pedagogy" : "Dân cư phân bố không đều: đông ở đồng bằng và ven biển, thưa ở miền núi.",
+                     "summary" : "Bản đồ tô màu các tỉnh, thành phố theo mật độ dân số, đơn vị người trên ki-lô-mét vuông; màu càng đậm thì mật độ càng cao. Màu đậm nhất, từ 1000 trở lên, tập trung quanh Hà Nội, Hải Phòng, Hưng Yên ở Đồng bằng sông Hồng và quanh Thành phố Hồ Chí Minh. Nhiều tỉnh ở Đồng bằng sông Cửu Long có màu cam đậm, từ 500 đến dưới 1000. Vùng núi phía Bắc và Tây Nguyên màu vàng nhạt, mật độ thấp, như Lai Châu, Điện Biên, Sơn La, Cao Bằng dưới 100. Góc trên bên phải có tháp dân số năm 1979 và năm 2024: năm 1979 đáy rất rộng, đỉnh nhọn; năm 2024 đáy thu hẹp, phần giữa phình rộng.",
+                     "table" : {
+                        "headers" : [
+                           "Mật độ dân số",
+                           "Màu trên bản đồ"
+                        ],
+                        "rows" : [
+                           [
+                              "Từ 1000 người trên ki-lô-mét vuông trở lên",
+                              "Đỏ nâu"
+                           ],
+                           [
+                              "Từ 500 đến dưới 1000",
+                              "Cam đậm"
+                           ],
+                           [
+                              "Từ 200 đến dưới 500",
+                              "Cam nhạt"
+                           ],
+                           [
+                              "Từ 100 đến dưới 200",
+                              "Vàng"
+                           ],
+                           [
+                              "Dưới 100",
+                              "Vàng rất nhạt"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Trình bày được đặc điểm dân số.",
+                  "Phân tích các thế mạnh và hạn chế về dân số đối với phát triển kinh tế - xã hội Việt Nam.",
+                  "Nêu được chiến lược và giải pháp phát triển dân số, liên hệ được một số vấn đề dân số ở địa phương.",
+                  "Sử dụng được bản đồ, số liệu thống kê để nhận xét, giải thích về đặc điểm dân số Việt Nam.",
+                  "Giải thích được một số vấn đề thực tế liên quan đến dân số nước ta.",
+                  "Vẽ được biểu đồ về dân số."
+               ],
+               "number" : 7,
+               "page" : 34,
+               "title" : "Dân số Việt Nam"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Lực lượng lao động từ 15 tuổi trở lên của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-08-hinh-8-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-08-hinh-8-1.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 8.1",
+                     "page" : 39,
+                     "pedagogy" : "Năm 2024 lực lượng lao động chiếm 52,2% tổng số dân. Nguồn lao động nước ta dồi dào.",
+                     "summary" : "Biểu đồ cột đứng, đơn vị triệu người. Lực lượng lao động tăng từ 50,4 năm 2010 lên 54,8 năm 2020, giảm còn 50,6 năm 2021, rồi tăng lại 52,9 năm 2024. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Lực lượng lao động"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "50,4 triệu người"
+                           ],
+                           [
+                              "2015",
+                              "54,3 triệu người"
+                           ],
+                           [
+                              "2020",
+                              "54,8 triệu người"
+                           ],
+                           [
+                              "2021",
+                              "50,6 triệu người"
+                           ],
+                           [
+                              "2024",
+                              "52,9 triệu người"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Tỉ lệ lao động từ 15 tuổi trở lên đã qua đào tạo phân theo trình độ chuyên môn kĩ thuật của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-08-bang-8-1",
+                     "kind" : "bang",
+                     "label" : "Bảng 8.1",
+                     "page" : 40,
+                     "pedagogy" : "Chất lượng lao động được nâng lên nhưng còn thiếu lao động trình độ cao.",
+                     "summary" : "Bảng tính theo phần trăm. Tỉ lệ đã qua đào tạo tăng từ 14,6% năm 2010 lên 28,4% năm 2024, tăng nhiều nhất ở trình độ đại học trở lên, từ 5,7% lên 13,6%. Lao động chưa qua đào tạo vẫn chiếm phần lớn, 71,6% năm 2024. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Trình độ",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Đã qua đào tạo",
+                              "14,6%",
+                              "20,4%",
+                              "24,1%",
+                              "28,4%"
+                           ],
+                           [
+                              "Trong đó: sơ cấp",
+                              "3,8%",
+                              "3,3%",
+                              "4,7%",
+                              "6,3%"
+                           ],
+                           [
+                              "Trong đó: trung cấp",
+                              "3,4%",
+                              "5,4%",
+                              "4,5%",
+                              "4,3%"
+                           ],
+                           [
+                              "Trong đó: cao đẳng",
+                              "1,7%",
+                              "3,0%",
+                              "3,8%",
+                              "4,2%"
+                           ],
+                           [
+                              "Trong đó: đại học trở lên",
+                              "5,7%",
+                              "8,7%",
+                              "11,1%",
+                              "13,6%"
+                           ],
+                           [
+                              "Chưa qua đào tạo",
+                              "85,4%",
+                              "79,6%",
+                              "75,9%",
+                              "71,6%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Cơ cấu lao động có việc làm phân theo ngành kinh tế của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-08-bang-8-2",
+                     "kind" : "bang",
+                     "label" : "Bảng 8.2",
+                     "page" : 41,
+                     "pedagogy" : "Cơ cấu lao động chuyển dịch theo hướng công nghiệp hóa, hiện đại hóa.",
+                     "summary" : "Bảng tính theo phần trăm. Tỉ lệ lao động nông nghiệp, lâm nghiệp và thủy sản giảm mạnh từ 49,5% xuống 26,4%. Công nghiệp và xây dựng tăng từ 20,9% lên 33,4%. Dịch vụ tăng từ 29,6% lên 40,2%. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Ngành",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Nông nghiệp, lâm nghiệp và thủy sản",
+                              "49,5%",
+                              "43,6%",
+                              "33,1%",
+                              "26,4%"
+                           ],
+                           [
+                              "Công nghiệp và xây dựng",
+                              "20,9%",
+                              "23,0%",
+                              "30,8%",
+                              "33,4%"
+                           ],
+                           [
+                              "Dịch vụ",
+                              "29,6%",
+                              "33,4%",
+                              "36,1%",
+                              "40,2%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Cơ cấu lao động có việc làm phân theo thành phần kinh tế của nước ta năm 2010 và năm 2024",
+                     "id" : "bai-08-hinh-8-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-08-hinh-8-2.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 8.2",
+                     "page" : 41,
+                     "pedagogy" : "Lao động đang dịch chuyển sang khu vực có vốn đầu tư nước ngoài.",
+                     "summary" : "Hai biểu đồ tròn cho năm 2010 và năm 2024, đơn vị phần trăm. Ở cả hai năm, khu vực kinh tế ngoài Nhà nước chiếm phần lớn nhất. Khu vực có vốn đầu tư nước ngoài tăng rõ, từ 3,5% lên 10,4%. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Thành phần kinh tế",
+                           "Năm 2010",
+                           "Năm 2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Kinh tế Nhà nước",
+                              "10,4%",
+                              "7,7%"
+                           ],
+                           [
+                              "Kinh tế ngoài Nhà nước",
+                              "86,1%",
+                              "81,9%"
+                           ],
+                           [
+                              "Khu vực có vốn đầu tư nước ngoài",
+                              "3,5%",
+                              "10,4%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Tỉ lệ thất nghiệp và thiếu việc làm trong độ tuổi lao động phân theo thành thị, nông thôn của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-08-bang-8-3",
+                     "kind" : "bang",
+                     "label" : "Bảng 8.3",
+                     "page" : 42,
+                     "pedagogy" : "Giải quyết việc làm vẫn là vấn đề cần được quan tâm.",
+                     "summary" : "Bảng tính theo phần trăm. Tỉ lệ thất nghiệp ở thành thị luôn cao hơn nông thôn, năm 2024 là 2,53% so với 2,04%. Ngược lại, tỉ lệ thiếu việc làm ở nông thôn cao hơn thành thị, năm 2024 là 2,22% so với 1,29%. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Chỉ tiêu",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Thất nghiệp ở thành thị",
+                              "4,29%",
+                              "3,37%",
+                              "3,89%",
+                              "2,53%"
+                           ],
+                           [
+                              "Thất nghiệp ở nông thôn",
+                              "2,35%",
+                              "1,82%",
+                              "1,75%",
+                              "2,04%"
+                           ],
+                           [
+                              "Thiếu việc làm ở thành thị",
+                              "1,82%",
+                              "0,84%",
+                              "1,69%",
+                              "1,29%"
+                           ],
+                           [
+                              "Thiếu việc làm ở nông thôn",
+                              "4,26%",
+                              "2,39%",
+                              "2,94%",
+                              "2,22%"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Trình bày được đặc điểm nguồn lao động; phân tích được tình hình sử dụng lao động theo ngành, theo thành phần kinh tế ở nước ta.",
+                  "Phân tích được vấn đề việc làm ở nước ta.",
+                  "Nêu được các hướng giải quyết việc làm ở nước ta.",
+                  "Liên hệ được thực tế địa phương về vấn đề lao động, việc làm.",
+                  "Phân tích được các biểu đồ, bảng số liệu về lao động và việc làm."
+               ],
+               "number" : 8,
+               "page" : 39,
+               "title" : "Lao động và việc làm"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Số dân thành thị và tỉ lệ dân thành thị nước ta giai đoạn 1980 – 2024",
+                     "id" : "bai-09-bang-9",
+                     "kind" : "bang",
+                     "label" : "Bảng 9",
+                     "page" : 43,
+                     "pedagogy" : "Đô thị hóa diễn ra nhanh hơn từ khi nước ta Đổi mới, nhưng tỉ lệ dân thành thị vẫn dưới một nửa.",
+                     "summary" : "Bảng cho biết số dân thành thị tăng liên tục từ 10,1 triệu người năm 1980 lên 39,0 triệu người năm 2024. Tỉ lệ dân thành thị tăng từ 19,2% lên 38,5%. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Số dân thành thị",
+                           "Tỉ lệ dân thành thị"
+                        ],
+                        "rows" : [
+                           [
+                              "1980",
+                              "10,1 triệu người",
+                              "19,2%"
+                           ],
+                           [
+                              "1990",
+                              "12,9 triệu người",
+                              "19,5%"
+                           ],
+                           [
+                              "2000",
+                              "18,7 triệu người",
+                              "24,1%"
+                           ],
+                           [
+                              "2010",
+                              "26,5 triệu người",
+                              "30,4%"
+                           ],
+                           [
+                              "2024",
+                              "39,0 triệu người",
+                              "38,5%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Tỉ lệ dân thành thị của các vùng kinh tế - xã hội ở nước ta năm 2024",
+                     "id" : "bai-09-hinh-9-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-09-hinh-9-1.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 9.1",
+                     "page" : 44,
+                     "pedagogy" : "Mức độ đô thị hóa chênh lệch lớn giữa các vùng. Đông Nam Bộ cao hơn hẳn.",
+                     "summary" : "Biểu đồ thanh ngang, đơn vị phần trăm. Thanh dài nhất là Đông Nam Bộ, 62,8%. Thanh ngắn nhất là Trung du và miền núi phía Bắc, 23,9%. Nguồn: Cục Thống kê năm 2024.",
+                     "table" : {
+                        "headers" : [
+                           "Vùng",
+                           "Tỉ lệ dân thành thị"
+                        ],
+                        "rows" : [
+                           [
+                              "Trung du và miền núi phía Bắc",
+                              "23,9%"
+                           ],
+                           [
+                              "Đồng bằng sông Hồng",
+                              "38,1%"
+                           ],
+                           [
+                              "Bắc Trung Bộ",
+                              "26,1%"
+                           ],
+                           [
+                              "Duyên hải Nam Trung Bộ và Tây Nguyên",
+                              "37,1%"
+                           ],
+                           [
+                              "Đông Nam Bộ",
+                              "62,8%"
+                           ],
+                           [
+                              "Đồng bằng sông Cửu Long",
+                              "28,6%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Một góc Thủ đô Hà Nội",
+                     "id" : "bai-09-hinh-9-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-09-hinh-9-2.jpg",
+                     "kind" : "hinh-anh",
+                     "label" : "Hình 9.2",
+                     "page" : 45,
+                     "pedagogy" : "Đô thị lớn được mở rộng cả chiều rộng lẫn chiều cao, hướng tới đô thị hiện đại và xanh.",
+                     "summary" : "Ảnh chụp từ trên cao. Phía trước bên trái là khu nhà thấp san sát. Ở giữa là công viên nhiều cây xanh với hồ nước và các công trình lớn. Bên phải là đại lộ rộng nhiều làn xe. Phía xa là rất nhiều tòa nhà cao tầng dưới bầu trời xanh."
+                  }
+               ],
+               "goals" : [
+                  "Trình bày được đặc điểm đô thị hóa ở Việt Nam.",
+                  "Phân tích được ảnh hưởng của đô thị hóa đến phát triển kinh tế - xã hội.",
+                  "Sử dụng được số liệu thống kê để nhận xét và giải thích về đô thị hóa ở nước ta."
+               ],
+               "number" : 9,
+               "page" : 43,
+               "title" : "Đô thị hóa"
+            },
+            {
+               "figures" : [],
+               "goals" : [
+                  "Viết được báo cáo giới thiệu về một trong các chủ đề: dân số, lao động và việc làm, đô thị hóa ở Việt Nam."
+               ],
+               "number" : 10,
+               "page" : 46,
+               "title" : "Thực hành: Viết báo cáo về một chủ đề dân cư ở Việt Nam"
+            }
+         ],
+         "number" : 2,
+         "title" : "Địa lí dân cư"
+      },
+      {
+         "lessons" : [
+            {
+               "figures" : [
+                  {
+                     "caption" : "Cơ cấu GDP ở nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-11-hinh-11",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-11-hinh-11.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 11",
+                     "page" : 48,
+                     "pedagogy" : "Tỉ trọng nông nghiệp giảm, công nghiệp và dịch vụ cao, đúng hướng công nghiệp hóa.",
+                     "summary" : "Biểu đồ miền, tổng mỗi năm là 100%. Bốn miền từ dưới lên là nông nghiệp, lâm nghiệp và thủy sản; công nghiệp và xây dựng; dịch vụ; thuế sản phẩm trừ trợ cấp sản phẩm. Miền nông nghiệp thu hẹp từ 15,4% xuống 11,9%. Miền công nghiệp và xây dựng mở rộng từ 33,0% lên 37,6%. Dịch vụ chiếm tỉ trọng lớn nhất, năm 2024 là 42,4%. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Nhóm ngành",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Nông nghiệp, lâm nghiệp và thủy sản",
+                              "15,4%",
+                              "14,5%",
+                              "12,7%",
+                              "11,9%"
+                           ],
+                           [
+                              "Công nghiệp và xây dựng",
+                              "33,0%",
+                              "34,2%",
+                              "36,7%",
+                              "37,6%"
+                           ],
+                           [
+                              "Dịch vụ",
+                              "40,6%",
+                              "42,2%",
+                              "41,8%",
+                              "42,4%"
+                           ],
+                           [
+                              "Thuế sản phẩm trừ trợ cấp sản phẩm",
+                              "11,0%",
+                              "9,1%",
+                              "8,8%",
+                              "8,1%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Cơ cấu GDP phân theo thành phần kinh tế ở nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-11-bang-11",
+                     "kind" : "bang",
+                     "label" : "Bảng 11",
+                     "page" : 49,
+                     "pedagogy" : "Kinh tế Nhà nước giữ vai trò chủ đạo, còn khu vực có vốn đầu tư nước ngoài ngày càng quan trọng.",
+                     "summary" : "Bảng tính theo phần trăm. Kinh tế ngoài Nhà nước chiếm tỉ trọng lớn nhất, khoảng một nửa. Kinh tế Nhà nước giảm từ 24,2% xuống 21,1%. Khu vực có vốn đầu tư nước ngoài tăng rõ, từ 15,1% lên 20,4%. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Thành phần",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Kinh tế Nhà nước",
+                              "24,2%",
+                              "22,8%",
+                              "20,7%",
+                              "21,1%"
+                           ],
+                           [
+                              "Kinh tế ngoài Nhà nước",
+                              "49,7%",
+                              "50,6%",
+                              "50,5%",
+                              "50,4%"
+                           ],
+                           [
+                              "Khu vực có vốn đầu tư nước ngoài",
+                              "15,1%",
+                              "17,5%",
+                              "20,0%",
+                              "20,4%"
+                           ],
+                           [
+                              "Thuế sản phẩm trừ trợ cấp sản phẩm",
+                              "11,0%",
+                              "9,1%",
+                              "8,8%",
+                              "8,1%"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Phân tích được ý nghĩa của sự chuyển dịch cơ cấu kinh tế ở nước ta.",
+                  "Chứng minh và giải thích được sự chuyển dịch cơ cấu kinh tế của nước ta theo hướng công nghiệp hóa, hiện đại hóa.",
+                  "Nêu và đánh giá được vai trò của các thành phần kinh tế trong nền kinh tế đất nước hiện nay.",
+                  "Vẽ được biểu đồ, phân tích biểu đồ và số liệu thống kê liên quan đến chuyển dịch cơ cấu kinh tế."
+               ],
+               "number" : 11,
+               "page" : 47,
+               "title" : "Chuyển dịch cơ cấu kinh tế"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Cơ cấu giá trị sản xuất ngành nông nghiệp nước ta năm 2010 và năm 2024",
+                     "id" : "bai-12-hinh-12-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-12-hinh-12-1.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 12.1",
+                     "page" : 53,
+                     "pedagogy" : "Cơ cấu chuyển dịch theo hướng giảm trồng trọt, tăng chăn nuôi và dịch vụ.",
+                     "summary" : "Hai biểu đồ hình vành khuyên; vòng năm 2024 lớn hơn vì tổng giá trị tăng từ 675,4 nghìn tỉ đồng lên 2056,4 nghìn tỉ đồng. Trồng trọt chiếm phần lớn nhất nhưng tỉ trọng giảm, chăn nuôi và dịch vụ nông nghiệp tăng. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Ngành",
+                           "Năm 2010",
+                           "Năm 2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Trồng trọt",
+                              "73,4%",
+                              "65,3%"
+                           ],
+                           [
+                              "Chăn nuôi",
+                              "25,1%",
+                              "30,6%"
+                           ],
+                           [
+                              "Dịch vụ nông nghiệp",
+                              "1,5%",
+                              "4,1%"
+                           ],
+                           [
+                              "Tổng giá trị",
+                              "675,4 nghìn tỉ đồng",
+                              "2056,4 nghìn tỉ đồng"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Diện tích gieo trồng các nhóm cây trồng của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-12-bang-12-1",
+                     "kind" : "bang",
+                     "label" : "Bảng 12.1",
+                     "page" : 54,
+                     "pedagogy" : "Cơ cấu cây trồng chuyển sang các cây có giá trị kinh tế cao hơn, như cây ăn quả.",
+                     "summary" : "Bảng tính theo nghìn héc-ta. Cây lương thực có hạt chiếm diện tích lớn nhất nhưng giảm sau năm 2015. Cây ăn quả tăng nhanh, từ 779,7 lên 1297,7. Cây công nghiệp giảm nhẹ. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Tổng số",
+                           "Cây lương thực có hạt",
+                           "Cây công nghiệp",
+                           "Cây ăn quả",
+                           "Cây khác"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "14061,1 nghìn ha",
+                              "8615,9 nghìn ha",
+                              "2808,1 nghìn ha",
+                              "779,7 nghìn ha",
+                              "1857,4 nghìn ha"
+                           ],
+                           [
+                              "2015",
+                              "14945,3 nghìn ha",
+                              "9008,8 nghìn ha",
+                              "2831,3 nghìn ha",
+                              "824,4 nghìn ha",
+                              "2280,8 nghìn ha"
+                           ],
+                           [
+                              "2020",
+                              "14487,4 nghìn ha",
+                              "8222,6 nghìn ha",
+                              "2643,6 nghìn ha",
+                              "1135,2 nghìn ha",
+                              "2486,0 nghìn ha"
+                           ],
+                           [
+                              "2024",
+                              "14462,4 nghìn ha",
+                              "7998,8 nghìn ha",
+                              "2588,9 nghìn ha",
+                              "1297,7 nghìn ha",
+                              "2577,0 nghìn ha"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Diện tích gieo trồng và sản lượng lúa của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-12-hinh-12-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-12-hinh-12-2.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 12.2",
+                     "page" : 54,
+                     "pedagogy" : "So với năm 2010, diện tích lúa giảm nhưng sản lượng vẫn tăng nhờ năng suất cao hơn.",
+                     "summary" : "Biểu đồ kết hợp: cột là diện tích gieo trồng lúa, đơn vị nghìn héc-ta; đường là sản lượng, đơn vị triệu tấn. Diện tích tăng đến năm 2015 rồi giảm. Sản lượng cao nhất năm 2015 là 45,1 triệu tấn, giảm năm 2020 và tăng nhẹ năm 2024. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Diện tích gieo trồng",
+                           "Sản lượng"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "7489,4 nghìn ha",
+                              "40,0 triệu tấn"
+                           ],
+                           [
+                              "2015",
+                              "7828,0 nghìn ha",
+                              "45,1 triệu tấn"
+                           ],
+                           [
+                              "2020",
+                              "7278,9 nghìn ha",
+                              "42,8 triệu tấn"
+                           ],
+                           [
+                              "2024",
+                              "7127,1 nghìn ha",
+                              "43,5 triệu tấn"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Bản đồ nông nghiệp Việt Nam năm 2024",
+                     "id" : "bai-12-hinh-12-3",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-12-hinh-12-3.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 12.3",
+                     "page" : 55,
+                     "pedagogy" : "Em hãy tìm hai vùng trồng lúa lớn và vùng trồng nhiều cà phê, cao su.",
+                     "summary" : "Bản đồ dùng màu thể hiện vùng sản xuất và ký hiệu thể hiện cây trồng, vật nuôi. Màu vàng nhạt, vùng cây lương thực, thực phẩm và cây công nghiệp hàng năm, tập trung ở Đồng bằng sông Hồng, ven biển miền Trung và Đồng bằng sông Cửu Long. Màu cam, vùng cây công nghiệp lâu năm và cây ăn quả, nổi rõ ở Tây Nguyên và Đông Nam Bộ. Màu xanh lá thể hiện rừng và nông lâm kết hợp ở vùng núi phía Bắc và dải núi miền Trung. Màu tím, vùng nuôi trồng thủy sản, thấy rõ ở Cà Mau. Trâu, bò, lợn, gia cầm được thể hiện bằng ký hiệu ở nhiều nơi.",
+                     "table" : {
+                        "headers" : [
+                           "Màu trên bản đồ",
+                           "Ý nghĩa"
+                        ],
+                        "rows" : [
+                           [
+                              "Vàng nhạt",
+                              "Vùng trồng cây lương thực, thực phẩm và cây công nghiệp hàng năm"
+                           ],
+                           [
+                              "Cam",
+                              "Vùng trồng cây công nghiệp lâu năm và cây ăn quả"
+                           ],
+                           [
+                              "Xanh nhạt",
+                              "Vùng nông lâm kết hợp"
+                           ],
+                           [
+                              "Xanh đậm",
+                              "Vùng rừng"
+                           ],
+                           [
+                              "Tím",
+                              "Vùng nuôi trồng thủy sản"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Diện tích một số cây công nghiệp lâu năm ở nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-12-bang-12-2",
+                     "kind" : "bang",
+                     "label" : "Bảng 12.2",
+                     "page" : 56,
+                     "pedagogy" : "Việt Nam là nước xuất khẩu cà phê, hồ tiêu và điều hàng đầu thế giới.",
+                     "summary" : "Bảng tính theo nghìn héc-ta. Năm 2024 cao su có diện tích lớn nhất, 909,3, tiếp theo là cà phê 731,9. Cà phê tăng liên tục. Điều giảm so với năm 2010. Hồ tiêu tăng mạnh đến năm 2020 rồi giảm. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Điều",
+                           "Cao su",
+                           "Cà phê",
+                           "Chè",
+                           "Hồ tiêu"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "379,3 nghìn ha",
+                              "748,7 nghìn ha",
+                              "554,8 nghìn ha",
+                              "129,9 nghìn ha",
+                              "51,3 nghìn ha"
+                           ],
+                           [
+                              "2015",
+                              "290,4 nghìn ha",
+                              "985,6 nghìn ha",
+                              "643,3 nghìn ha",
+                              "133,6 nghìn ha",
+                              "101,6 nghìn ha"
+                           ],
+                           [
+                              "2020",
+                              "302,4 nghìn ha",
+                              "932,4 nghìn ha",
+                              "695,6 nghìn ha",
+                              "123,6 nghìn ha",
+                              "131,8 nghìn ha"
+                           ],
+                           [
+                              "2024",
+                              "295,9 nghìn ha",
+                              "909,3 nghìn ha",
+                              "731,9 nghìn ha",
+                              "121,9 nghìn ha",
+                              "109,8 nghìn ha"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Số lượng gia súc, gia cầm của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-12-bang-12-3",
+                     "kind" : "bang",
+                     "label" : "Bảng 12.3",
+                     "page" : 57,
+                     "pedagogy" : "Chăn nuôi lợn và gia cầm phát triển mạnh nhờ thức ăn công nghiệp và trang trại tập trung.",
+                     "summary" : "Đàn trâu giảm liên tục, từ 2917,7 xuống 2032,4 nghìn con. Đàn bò nhìn chung tăng so với năm 2010. Đàn lợn biến động, thấp nhất năm 2020. Gia cầm tăng nhanh, từ 301,9 lên 584,1 triệu con. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Trâu",
+                           "Bò",
+                           "Lợn",
+                           "Gia cầm"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "2917,7 nghìn con",
+                              "5904,7 nghìn con",
+                              "27347,5 nghìn con",
+                              "301,9 triệu con"
+                           ],
+                           [
+                              "2015",
+                              "2626,1 nghìn con",
+                              "5749,9 nghìn con",
+                              "28864,0 nghìn con",
+                              "369,5 triệu con"
+                           ],
+                           [
+                              "2020",
+                              "2332,8 nghìn con",
+                              "6325,5 nghìn con",
+                              "22028,1 nghìn con",
+                              "512,7 triệu con"
+                           ],
+                           [
+                              "2024",
+                              "2032,4 nghìn con",
+                              "6212,2 nghìn con",
+                              "26519,4 nghìn con",
+                              "584,1 triệu con"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Phân tích được các thế mạnh, hạn chế đối với phát triển nền nông nghiệp ở nước ta.",
+                  "Trình bày được sự chuyển dịch cơ cấu nông nghiệp và phát triển, phân bố nông nghiệp (trồng trọt, chăn nuôi) thông qua bản đồ, bảng số liệu, tư liệu.",
+                  "Nêu được xu hướng phát triển trong nông nghiệp nước ta."
+               ],
+               "number" : 12,
+               "page" : 51,
+               "title" : "Vấn đề phát triển ngành nông nghiệp"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Diện tích rừng và tỉ lệ che phủ rừng theo các vùng ở nước ta năm 2024",
+                     "id" : "bai-13-bang-13-1",
+                     "kind" : "bang",
+                     "label" : "Bảng 13.1",
+                     "page" : 59,
+                     "pedagogy" : "Rừng tập trung ở các vùng đồi núi.",
+                     "summary" : "Trung du và miền núi phía Bắc có diện tích rừng lớn nhất, 5340,4 nghìn héc-ta, tiếp theo là Duyên hải Nam Trung Bộ và Tây Nguyên. Tỉ lệ che phủ cao nhất ở Bắc Trung Bộ, 57,6%, thấp nhất ở Đồng bằng sông Cửu Long, 5,4%. Nguồn: Cục Thống kê năm 2024.",
+                     "table" : {
+                        "headers" : [
+                           "Vùng",
+                           "Tổng diện tích rừng",
+                           "Rừng tự nhiên",
+                           "Rừng trồng",
+                           "Tỉ lệ che phủ rừng"
+                        ],
+                        "rows" : [
+                           [
+                              "Trung du và miền núi phía Bắc",
+                              "5340,4 nghìn ha",
+                              "3705,4 nghìn ha",
+                              "1635,0 nghìn ha",
+                              "54,7%"
+                           ],
+                           [
+                              "Đồng bằng sông Hồng",
+                              "560,7 nghìn ha",
+                              "219,9 nghìn ha",
+                              "340,8 nghìn ha",
+                              "21,0%"
+                           ],
+                           [
+                              "Bắc Trung Bộ",
+                              "3169,3 nghìn ha",
+                              "2203,0 nghìn ha",
+                              "966,3 nghìn ha",
+                              "57,6%"
+                           ],
+                           [
+                              "Duyên hải Nam Trung Bộ và Tây Nguyên",
+                              "5085,3 nghìn ha",
+                              "3668,4 nghìn ha",
+                              "1416,9 nghìn ha",
+                              "48,8%"
+                           ],
+                           [
+                              "Đông Nam Bộ",
+                              "495,9 nghìn ha",
+                              "259,0 nghìn ha",
+                              "236,9 nghìn ha",
+                              "16,9%"
+                           ],
+                           [
+                              "Đồng bằng sông Cửu Long",
+                              "222,7 nghìn ha",
+                              "78,2 nghìn ha",
+                              "144,5 nghìn ha",
+                              "5,4%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Bản đồ lâm nghiệp Việt Nam năm 2024",
+                     "id" : "bai-13-hinh-13-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-13-hinh-13-1.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 13.1",
+                     "page" : 61,
+                     "pedagogy" : "Lâm nghiệp phát triển mạnh ở các tỉnh nhiều đồi núi.",
+                     "summary" : "Bản đồ tô màu xanh theo tỉ trọng giá trị sản xuất lâm nghiệp của từng tỉnh, thành phố so với cả nước; màu càng đậm thì tỉ trọng càng lớn. Màu đậm nhất, từ 5% trở lên, thấy ở Tuyên Quang, Lào Cai, Phú Thọ, Thanh Hóa, Nghệ An, Quảng Ngãi và Đồng Nai. Nhiều tỉnh đồng bằng có màu nhạt nhất, dưới 1%. Bản đồ đánh dấu các vườn quốc gia như Ba Bể, Cúc Phương, Pù Mát, Phong Nha - Kẻ Bàng, Cát Tiên, U Minh Hạ, và các khu dự trữ sinh quyển thế giới như Cát Bà, Cần Giờ, Mũi Cà Mau.",
+                     "table" : {
+                        "headers" : [
+                           "Tỉ trọng giá trị sản xuất lâm nghiệp",
+                           "Màu trên bản đồ"
+                        ],
+                        "rows" : [
+                           [
+                              "Từ 5,0% trở lên",
+                              "Xanh đậm"
+                           ],
+                           [
+                              "Từ 3,0% đến dưới 5,0%",
+                              "Xanh vừa"
+                           ],
+                           [
+                              "Từ 1,0% đến dưới 3,0%",
+                              "Xanh nhạt"
+                           ],
+                           [
+                              "Dưới 1,0%",
+                              "Xanh rất nhạt"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Bản đồ thủy sản Việt Nam năm 2024",
+                     "id" : "bai-13-hinh-13-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-13-hinh-13-2.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 13.2",
+                     "page" : 64,
+                     "pedagogy" : "Đồng bằng sông Cửu Long là vùng thủy sản lớn nhất cả nước.",
+                     "summary" : "Bản đồ tô màu tím theo tỉ trọng giá trị sản xuất thủy sản của từng tỉnh, thành phố so với cả nước; màu càng đậm thì tỉ trọng càng lớn. Màu đậm nhất, từ 5% trở lên, tập trung ở Đồng bằng sông Cửu Long như An Giang, Cà Mau, Cần Thơ, Vĩnh Long, Đồng Tháp và ở Thành phố Hồ Chí Minh. Vùng núi phía Bắc có màu nhạt nhất, dưới 1%. Ký hiệu thuyền thể hiện khai thác hải sản trên biển; ký hiệu con cá thể hiện nuôi trồng thủy sản, nhiều nhất ở ven biển phía nam.",
+                     "table" : {
+                        "headers" : [
+                           "Tỉ trọng giá trị sản xuất thủy sản",
+                           "Màu trên bản đồ"
+                        ],
+                        "rows" : [
+                           [
+                              "Từ 5,0% trở lên",
+                              "Tím đậm"
+                           ],
+                           [
+                              "Từ 3,0% đến dưới 5,0%",
+                              "Tím vừa"
+                           ],
+                           [
+                              "Từ 1,0% đến dưới 3,0%",
+                              "Tím nhạt"
+                           ],
+                           [
+                              "Dưới 1,0%",
+                              "Tím rất nhạt"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Sản lượng thủy sản của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-13-bang-13-2",
+                     "kind" : "bang",
+                     "label" : "Bảng 13.2",
+                     "page" : 65,
+                     "pedagogy" : "Cơ cấu thủy sản chuyển dịch theo hướng tăng tỉ trọng nuôi trồng.",
+                     "summary" : "Tổng sản lượng thủy sản tăng nhanh, từ 5204,5 lên 9656,3 nghìn tấn. Nuôi trồng luôn cao hơn khai thác và tăng mạnh, đạt 5817,6 nghìn tấn năm 2024. Khai thác giảm nhẹ so với năm 2020. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Tổng số",
+                           "Khai thác",
+                           "Nuôi trồng"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "5204,5 nghìn tấn",
+                              "2472,2 nghìn tấn",
+                              "2732,3 nghìn tấn"
+                           ],
+                           [
+                              "2015",
+                              "6727,2 nghìn tấn",
+                              "3176,5 nghìn tấn",
+                              "3550,7 nghìn tấn"
+                           ],
+                           [
+                              "2020",
+                              "8635,7 nghìn tấn",
+                              "3896,5 nghìn tấn",
+                              "4739,2 nghìn tấn"
+                           ],
+                           [
+                              "2024",
+                              "9656,3 nghìn tấn",
+                              "3838,7 nghìn tấn",
+                              "5817,6 nghìn tấn"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Phân tích được các thế mạnh và hạn chế đối với phát triển lâm nghiệp.",
+                  "Trình bày được tình hình phát triển và phân bố lâm nghiệp thông qua bản đồ, bảng số liệu, tư liệu.",
+                  "Trình bày được vấn đề quản lí và bảo vệ tài nguyên rừng.",
+                  "Phân tích được các thế mạnh và hạn chế đối với phát triển ngành thủy sản.",
+                  "Trình bày được sự chuyển dịch cơ cấu, tình hình phát triển và phân bố ngành thủy sản thông qua bản đồ, bảng số liệu, tư liệu."
+               ],
+               "number" : 13,
+               "page" : 59,
+               "title" : "Vấn đề phát triển ngành lâm nghiệp và thủy sản"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Số lượng trang trại và cơ cấu trang trại phân theo lĩnh vực hoạt động ở nước ta năm 2011 và năm 2024",
+                     "id" : "bai-14-bang-14",
+                     "kind" : "bang",
+                     "label" : "Bảng 14",
+                     "page" : 66,
+                     "pedagogy" : "Cơ cấu trang trại chuyển dịch cùng xu hướng của ngành nông nghiệp, tăng chăn nuôi.",
+                     "summary" : "Tổng số trang trại tăng từ 20078 lên 26111. Trang trại chăn nuôi tăng mạnh nhất, từ 31,2% lên 54,6%. Tỉ trọng trang trại trồng trọt và nuôi trồng thủy sản giảm. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Loại hình trang trại",
+                           "Số lượng năm 2011",
+                           "Tỉ trọng năm 2011",
+                           "Số lượng năm 2024",
+                           "Tỉ trọng năm 2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Tổng số",
+                              "20078 trang trại",
+                              "100%",
+                              "26111 trang trại",
+                              "100%"
+                           ],
+                           [
+                              "Trồng trọt",
+                              "8635 trang trại",
+                              "43,0%",
+                              "8035 trang trại",
+                              "30,8%"
+                           ],
+                           [
+                              "Chăn nuôi",
+                              "6267 trang trại",
+                              "31,2%",
+                              "14256 trang trại",
+                              "54,6%"
+                           ],
+                           [
+                              "Nuôi trồng thủy sản",
+                              "4440 trang trại",
+                              "22,1%",
+                              "2979 trang trại",
+                              "11,4%"
+                           ],
+                           [
+                              "Khác",
+                              "736 trang trại",
+                              "3,7%",
+                              "841 trang trại",
+                              "3,2%"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Phân tích được một số hình thức tổ chức lãnh thổ nông nghiệp ở Việt Nam: trang trại, khu nông nghiệp công nghệ cao, vùng chuyên canh."
+               ],
+               "number" : 14,
+               "page" : 66,
+               "title" : "Tổ chức lãnh thổ nông nghiệp"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Giá trị sản xuất ngành nông nghiệp, lâm nghiệp và thủy sản nước ta năm 2010 và năm 2024",
+                     "id" : "bai-15-bang-15",
+                     "kind" : "bang",
+                     "label" : "Bảng 15",
+                     "page" : 69,
+                     "pedagogy" : "Em hãy tính tỉ trọng từng ngành trong tổng giá trị rồi chọn dạng biểu đồ phù hợp.",
+                     "summary" : "Tổng giá trị sản xuất tăng từ 876,0 lên 2762,8 nghìn tỉ đồng. Cả ba ngành đều tăng; nông nghiệp lớn nhất, thủy sản đứng thứ hai. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Tổng giá trị",
+                           "Nông nghiệp",
+                           "Lâm nghiệp",
+                           "Thủy sản"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "876,0 nghìn tỉ đồng",
+                              "675,4 nghìn tỉ đồng",
+                              "22,8 nghìn tỉ đồng",
+                              "177,8 nghìn tỉ đồng"
+                           ],
+                           [
+                              "2024",
+                              "2762,8 nghìn tỉ đồng",
+                              "2056,4 nghìn tỉ đồng",
+                              "81,7 nghìn tỉ đồng",
+                              "624,7 nghìn tỉ đồng"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Khái quát được vai trò của nông nghiệp, lâm nghiệp, thủy sản trong quá trình công nghiệp hóa, hiện đại hóa đất nước và xây dựng nông thôn mới.",
+                  "Vẽ được biểu đồ, nhận xét, giải thích về tình hình phát triển và chuyển dịch cơ cấu ngành nông nghiệp, lâm nghiệp và thủy sản."
+               ],
+               "number" : 15,
+               "page" : 69,
+               "title" : "Thực hành: Tìm hiểu vai trò, tình hình phát triển và chuyển dịch cơ cấu ngành nông nghiệp, lâm nghiệp và thủy sản"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Cơ cấu giá trị sản xuất công nghiệp theo nhóm ngành ở nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-16-bang-16-1",
+                     "kind" : "bang",
+                     "label" : "Bảng 16.1",
+                     "page" : 70,
+                     "pedagogy" : "Cơ cấu chuyển dịch theo hướng giảm khai khoáng, tăng chế biến, chế tạo.",
+                     "summary" : "Công nghiệp chế biến, chế tạo chiếm tỉ trọng rất lớn, từ 86,2% lên 91,7%. Khai khoáng giảm mạnh từ 10,2% xuống 3,2%. Hai nhóm còn lại chiếm tỉ trọng nhỏ. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Nhóm ngành",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Khai khoáng",
+                              "10,2%",
+                              "5,3%",
+                              "3,1%",
+                              "3,2%"
+                           ],
+                           [
+                              "Chế biến, chế tạo",
+                              "86,2%",
+                              "90,7%",
+                              "92,8%",
+                              "91,7%"
+                           ],
+                           [
+                              "Sản xuất và phân phối điện, khí đốt, nước nóng, hơi nước và điều hòa không khí",
+                              "3,0%",
+                              "3,3%",
+                              "3,3%",
+                              "4,4%"
+                           ],
+                           [
+                              "Cung cấp nước, quản lí và xử lí rác thải, nước thải",
+                              "0,6%",
+                              "0,7%",
+                              "0,8%",
+                              "0,7%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Cơ cấu giá trị sản xuất công nghiệp phân theo thành phần kinh tế ở nước ta năm 2010 và năm 2024",
+                     "id" : "bai-16-hinh-16-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-16-hinh-16-1.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 16.1",
+                     "page" : 71,
+                     "pedagogy" : "Kinh tế ngoài Nhà nước và khu vực có vốn đầu tư nước ngoài ngày càng quan trọng.",
+                     "summary" : "Hai biểu đồ tròn, vòng năm 2024 lớn hơn. Khu vực có vốn đầu tư nước ngoài chiếm hơn một nửa và tăng từ 51,4% lên 58,5%. Kinh tế Nhà nước giảm mạnh từ 20,9% xuống 7,4%. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Thành phần",
+                           "Năm 2010",
+                           "Năm 2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Kinh tế Nhà nước",
+                              "20,9%",
+                              "7,4%"
+                           ],
+                           [
+                              "Kinh tế ngoài Nhà nước",
+                              "27,7%",
+                              "34,1%"
+                           ],
+                           [
+                              "Khu vực có vốn đầu tư nước ngoài",
+                              "51,4%",
+                              "58,5%"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Bản đồ tỉ trọng giá trị sản xuất công nghiệp của các tỉnh, thành phố so với cả nước và một số hình thức tổ chức lãnh thổ công nghiệp năm 2024",
+                     "id" : "bai-16-hinh-16-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-16-hinh-16-2.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 16.2",
+                     "page" : 72,
+                     "pedagogy" : "Công nghiệp tập trung ở Đồng bằng sông Hồng và Đông Nam Bộ.",
+                     "summary" : "Bản đồ tô màu cam theo tỉ trọng công nghiệp của từng tỉnh, thành phố; màu càng đậm thì tỉ trọng càng lớn. Màu đậm tập trung ở hai khu vực: quanh Hà Nội, Bắc Ninh, Hải Phòng, Thái Nguyên, Phú Thọ ở phía bắc và quanh Thành phố Hồ Chí Minh, Đồng Nai ở phía nam. Vùng núi và Tây Nguyên màu rất nhạt. Ký hiệu nhà máy chỉ khu công nghiệp, dày nhất ở hai khu vực trên. Ký hiệu bánh răng đỏ chỉ khu công nghệ cao, có ở khu vực Hà Nội, Đà Nẵng, Thành phố Hồ Chí Minh và Đồng Nai.",
+                     "table" : {
+                        "headers" : [
+                           "Tỉ trọng giá trị sản xuất công nghiệp",
+                           "Màu trên bản đồ"
+                        ],
+                        "rows" : [
+                           [
+                              "Từ 5,0% trở lên",
+                              "Cam đậm"
+                           ],
+                           [
+                              "Từ 3,0% đến dưới 5,0%",
+                              "Cam vừa"
+                           ],
+                           [
+                              "Từ 1,0% đến dưới 3,0%",
+                              "Cam nhạt"
+                           ],
+                           [
+                              "Dưới 1,0%",
+                              "Vàng rất nhạt"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Cơ cấu giá trị sản xuất công nghiệp phân theo các vùng kinh tế - xã hội ở nước ta năm 2010 và năm 2024",
+                     "id" : "bai-16-bang-16-2",
+                     "kind" : "bang",
+                     "label" : "Bảng 16.2",
+                     "page" : 73,
+                     "pedagogy" : "Phân bố công nghiệp theo vùng đã thay đổi rõ rệt.",
+                     "summary" : "Năm 2010 Đông Nam Bộ đứng đầu với 53,3%. Đến năm 2024 Đồng bằng sông Hồng vươn lên đứng đầu với 36,5%, Đông Nam Bộ còn 34,9%. Trung du và miền núi phía Bắc và Bắc Trung Bộ tăng hơn gấp đôi. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Vùng",
+                           "Năm 2010",
+                           "Năm 2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Trung du và miền núi phía Bắc",
+                              "5,2%",
+                              "10,9%"
+                           ],
+                           [
+                              "Đồng bằng sông Hồng",
+                              "22,5%",
+                              "36,5%"
+                           ],
+                           [
+                              "Bắc Trung Bộ",
+                              "2,4%",
+                              "5,0%"
+                           ],
+                           [
+                              "Duyên hải Nam Trung Bộ và Tây Nguyên",
+                              "8,0%",
+                              "6,4%"
+                           ],
+                           [
+                              "Đông Nam Bộ",
+                              "53,3%",
+                              "34,9%"
+                           ],
+                           [
+                              "Đồng bằng sông Cửu Long",
+                              "8,6%",
+                              "6,3%"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Trình bày và giải thích được cơ cấu công nghiệp theo ngành, theo thành phần kinh tế, theo lãnh thổ."
+               ],
+               "number" : 16,
+               "page" : 70,
+               "title" : "Chuyển dịch cơ cấu ngành công nghiệp"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Sản lượng than sạch khai thác của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-17-bang-17-1",
+                     "kind" : "bang",
+                     "label" : "Bảng 17.1",
+                     "page" : 74,
+                     "pedagogy" : "Than phục vụ chủ yếu cho nhiệt điện và xuất khẩu.",
+                     "summary" : "Sản lượng than sạch giảm từ 44,8 triệu tấn năm 2010 xuống 41,7 triệu tấn năm 2015, sau đó tăng lên 45,3 triệu tấn năm 2024. Than khai thác chủ yếu ở Quảng Ninh. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Sản lượng than sạch"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "44,8 triệu tấn"
+                           ],
+                           [
+                              "2015",
+                              "41,7 triệu tấn"
+                           ],
+                           [
+                              "2020",
+                              "44,6 triệu tấn"
+                           ],
+                           [
+                              "2024",
+                              "45,3 triệu tấn"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Bản đồ công nghiệp khai thác than, dầu thô, khí tự nhiên và sản xuất điện Việt Nam năm 2024",
+                     "id" : "bai-17-hinh-17-1",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-17-hinh-17-1.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 17.1",
+                     "page" : 75,
+                     "pedagogy" : "Vị trí các nhà máy gắn với nguồn năng lượng: thủy điện ở miền núi, nhiệt điện gần mỏ than, dầu khí.",
+                     "summary" : "Bản đồ dùng ký hiệu để chỉ mỏ khai thác và nhà máy điện. Mỏ than, ô vuông đen, tập trung ở Quảng Ninh và Thái Nguyên. Mỏ dầu thô và khí tự nhiên nằm ngoài khơi phía nam, như Bạch Hổ, Rồng, Rạng Đông, Đại Hùng, Lan Tây, có đường ống dẫn khí vào Bà Rịa và Cà Mau. Nhà máy thủy điện, ngôi sao xanh dương, ở vùng núi phía Bắc và Tây Nguyên, như Sơn La, Hòa Bình, Ialy. Nhà máy nhiệt điện, ngôi sao đỏ, ở Đồng bằng sông Hồng, Quảng Ninh và phía nam. Nhà máy điện mặt trời, ngôi sao cam, và điện gió, ngôi sao xanh lá, ở miền Trung, Tây Nguyên và Đồng bằng sông Cửu Long."
+                  },
+                  {
+                     "caption" : "Sản lượng dầu thô và khí tự nhiên khai thác của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-17-hinh-17-2",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-17-hinh-17-2.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 17.2",
+                     "page" : 76,
+                     "pedagogy" : "Sản lượng dầu khí đã giảm rõ từ sau năm 2015.",
+                     "summary" : "Biểu đồ kết hợp: cột là sản lượng dầu thô, đơn vị triệu tấn, trong đó có phần khai thác trong nước; đường là khí tự nhiên, đơn vị tỉ mét khối. Cả dầu và khí cao nhất năm 2015 rồi giảm đến năm 2024. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Dầu thô",
+                           "Dầu thô khai thác trong nước",
+                           "Khí tự nhiên"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "15,0 triệu tấn",
+                              "14,8 triệu tấn",
+                              "9,4 tỉ mét khối"
+                           ],
+                           [
+                              "2015",
+                              "18,7 triệu tấn",
+                              "16,9 triệu tấn",
+                              "10,7 tỉ mét khối"
+                           ],
+                           [
+                              "2020",
+                              "11,5 triệu tấn",
+                              "9,7 triệu tấn",
+                              "9,2 tỉ mét khối"
+                           ],
+                           [
+                              "2024",
+                              "9,9 triệu tấn",
+                              "8,1 triệu tấn",
+                              "6,4 tỉ mét khối"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Sản lượng và cơ cấu nguồn điện sản xuất của nước ta năm 2010 và năm 2024",
+                     "id" : "bai-17-hinh-17-3",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-17-hinh-17-3.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 17.3",
+                     "page" : 77,
+                     "pedagogy" : "Ngành điện đang chuyển dần sang các nguồn năng lượng sạch.",
+                     "summary" : "Hai biểu đồ vành khuyên; vòng năm 2024 lớn hơn vì sản lượng điện tăng từ 91,7 lên 293,1 tỉ ki-lô-oát giờ. Nhiệt điện chiếm hơn một nửa ở cả hai năm. Thủy điện giảm tỉ trọng, năng lượng tái tạo tăng từ 6,0% lên 12,8%. Nguồn: Tập đoàn Điện lực Việt Nam.",
+                     "table" : {
+                        "headers" : [
+                           "Nguồn điện",
+                           "Năm 2010",
+                           "Năm 2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Thủy điện",
+                              "38,0%",
+                              "28,7%"
+                           ],
+                           [
+                              "Nhiệt điện",
+                              "56,0%",
+                              "56,6%"
+                           ],
+                           [
+                              "Năng lượng tái tạo",
+                              "6,0%",
+                              "12,8%"
+                           ],
+                           [
+                              "Nguồn khác",
+                              "0%",
+                              "1,9%"
+                           ],
+                           [
+                              "Tổng sản lượng",
+                              "91,7 tỉ ki-lô-oát giờ",
+                              "293,1 tỉ ki-lô-oát giờ"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Sản lượng một số sản phẩm của ngành sản xuất điện tử, máy vi tính nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-17-bang-17-2",
+                     "kind" : "bang",
+                     "label" : "Bảng 17.2",
+                     "page" : 78,
+                     "pedagogy" : "Đây là ngành xuất hiện muộn nhưng tăng trưởng nhanh.",
+                     "summary" : "Ti vi lắp ráp tăng mạnh từ 2,8 lên 15,1 triệu cái. Tủ lạnh, tủ đông tăng từ 1,5 lên 4,0 triệu cái. Máy in tăng đến năm 2020 rồi giảm. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Sản phẩm",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Máy in",
+                              "23,5 triệu cái",
+                              "25,8 triệu cái",
+                              "26,5 triệu cái",
+                              "22,0 triệu cái"
+                           ],
+                           [
+                              "Ti vi lắp ráp",
+                              "2,8 triệu cái",
+                              "5,5 triệu cái",
+                              "13,6 triệu cái",
+                              "15,1 triệu cái"
+                           ],
+                           [
+                              "Tủ lạnh, tủ đông dùng trong gia đình",
+                              "1,5 triệu cái",
+                              "1,6 triệu cái",
+                              "2,3 triệu cái",
+                              "4,0 triệu cái"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Sản lượng một số sản phẩm của ngành sản xuất, chế biến thực phẩm nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-17-bang-17-3",
+                     "kind" : "bang",
+                     "label" : "Bảng 17.3",
+                     "page" : 78,
+                     "pedagogy" : "Ngành chế biến thực phẩm dựa vào nguồn nguyên liệu dồi dào trong nước.",
+                     "summary" : "Nhìn chung các sản phẩm đều tăng. Sữa tươi tăng hơn ba lần, từ 520,6 lên 1601,6 triệu lít. Gạo xay xát tăng từ 33,5 lên 47,4 triệu tấn. Thủy sản ướp đông giảm nhẹ năm 2024. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Sản phẩm",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Thủy sản ướp đông",
+                              "1,3 triệu tấn",
+                              "1,7 triệu tấn",
+                              "2,2 triệu tấn",
+                              "2,1 triệu tấn"
+                           ],
+                           [
+                              "Dầu thực vật tinh luyện",
+                              "0,6 triệu tấn",
+                              "1,0 triệu tấn",
+                              "1,3 triệu tấn",
+                              "1,7 triệu tấn"
+                           ],
+                           [
+                              "Sữa tươi",
+                              "520,6 triệu lít",
+                              "1027,9 triệu lít",
+                              "1296,8 triệu lít",
+                              "1601,6 triệu lít"
+                           ],
+                           [
+                              "Gạo xay xát",
+                              "33,5 triệu tấn",
+                              "40,8 triệu tấn",
+                              "43,5 triệu tấn",
+                              "47,4 triệu tấn"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Bản đồ phân bố một số ngành công nghiệp chế biến, chế tạo Việt Nam năm 2024",
+                     "id" : "bai-17-hinh-17-4",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-17-hinh-17-4.jpg",
+                     "kind" : "ban-do",
+                     "label" : "Hình 17.4",
+                     "page" : 79,
+                     "pedagogy" : "Công nghiệp chế biến, chế tạo tập trung ở các đô thị lớn, nơi có nhiều lao động và thị trường.",
+                     "summary" : "Bản đồ dùng ký hiệu chỉ năm ngành: sản xuất sản phẩm điện tử, máy vi tính; sản xuất, chế biến thực phẩm; sản xuất đồ uống; dệt và sản xuất trang phục; sản xuất giày dép. Chế biến thực phẩm có ở hầu khắp các tỉnh. Nhiều ngành cùng tập trung quanh Hà Nội, Hải Phòng ở phía bắc và quanh Thành phố Hồ Chí Minh, Đồng Nai ở phía nam. Đà Nẵng, Cần Thơ, Khánh Hòa cũng có nhiều ngành."
+                  },
+                  {
+                     "caption" : "Sản lượng một số sản phẩm của ngành sản xuất đồ uống nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-17-bang-17-4",
+                     "kind" : "bang",
+                     "label" : "Bảng 17.4",
+                     "page" : 80,
+                     "pedagogy" : "Nhu cầu đồ uống đóng chai tăng cùng mức sống.",
+                     "summary" : "Nước tinh khiết tăng liên tục, từ 1342,9 lên 2941,5 triệu lít. Nước khoáng tăng đến năm 2020 rồi giảm nhẹ. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Sản phẩm",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Nước khoáng",
+                              "458,5 triệu lít",
+                              "877,3 triệu lít",
+                              "1140,6 triệu lít",
+                              "1085,8 triệu lít"
+                           ],
+                           [
+                              "Nước tinh khiết",
+                              "1342,9 triệu lít",
+                              "2390,1 triệu lít",
+                              "2606,2 triệu lít",
+                              "2941,5 triệu lít"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Sản lượng một số sản phẩm của ngành dệt và sản xuất trang phục nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-17-bang-17-5",
+                     "kind" : "bang",
+                     "label" : "Bảng 17.5",
+                     "page" : 81,
+                     "pedagogy" : "Dệt may là một ngành công nghiệp quan trọng của nước ta.",
+                     "summary" : "Cả ba sản phẩm tăng liên tục. Sợi tăng từ 0,8 lên 4,4 triệu tấn. Vải tăng từ 1176,9 lên 3159,1 triệu mét vuông. Quần áo mặc thường tăng từ 2604,5 lên 5929,8 triệu cái. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Sản phẩm",
+                           "2010",
+                           "2015",
+                           "2020",
+                           "2024"
+                        ],
+                        "rows" : [
+                           [
+                              "Sợi",
+                              "0,8 triệu tấn",
+                              "1,9 triệu tấn",
+                              "3,3 triệu tấn",
+                              "4,4 triệu tấn"
+                           ],
+                           [
+                              "Vải",
+                              "1176,9 triệu mét vuông",
+                              "1525,6 triệu mét vuông",
+                              "2377,0 triệu mét vuông",
+                              "3159,1 triệu mét vuông"
+                           ],
+                           [
+                              "Quần áo mặc thường",
+                              "2604,5 triệu cái",
+                              "4320,0 triệu cái",
+                              "5406,8 triệu cái",
+                              "5929,8 triệu cái"
+                           ]
+                        ]
+                     }
+                  },
+                  {
+                     "caption" : "Sản lượng một số sản phẩm của ngành sản xuất giày, dép nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-17-hinh-17-5",
+                     "image" : "hoc-lieu/anh/dia-li-12/bai-17-hinh-17-5.jpg",
+                     "kind" : "bieu-do",
+                     "label" : "Hình 17.5",
+                     "page" : 82,
+                     "pedagogy" : "Giày dép là mặt hàng xuất khẩu chủ lực.",
+                     "summary" : "Biểu đồ cột đôi, đơn vị triệu đôi, cho các năm 2010, 2020 và 2024. Giày thể thao luôn cao hơn giày dép da và tăng rất nhanh, từ 347,0 lên 1038,7. Giày dép da tăng từ 192,2 lên 344,2. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Giày, dép da",
+                           "Giày thể thao"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "192,2 triệu đôi",
+                              "347,0 triệu đôi"
+                           ],
+                           [
+                              "2020",
+                              "287,2 triệu đôi",
+                              "838,4 triệu đôi"
+                           ],
+                           [
+                              "2024",
+                              "344,2 triệu đôi",
+                              "1038,7 triệu đôi"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Trình bày được đặc điểm phát triển và phân bố của một số ngành công nghiệp: khai thác than, dầu, khí; sản xuất điện; sản xuất sản phẩm điện tử, máy vi tính; sản xuất, chế biến thực phẩm; sản xuất đồ uống; dệt và sản xuất trang phục; sản xuất giày, dép thông qua bản đồ, bảng số liệu, tư liệu."
+               ],
+               "number" : 17,
+               "page" : 74,
+               "title" : "Một số ngành công nghiệp"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Các khu công nghệ cao ở Việt Nam đến năm 2025",
+                     "id" : "bai-18-bang-18",
+                     "kind" : "bang",
+                     "label" : "Bảng 18",
+                     "page" : 84,
+                     "pedagogy" : "Khu công nghệ cao là động lực thúc đẩy phát triển kinh tế và khoa học công nghệ.",
+                     "summary" : "Bảng giới thiệu năm khu công nghệ cao: Hòa Lạc, Thành phố Hồ Chí Minh, Đà Nẵng, công nghệ sinh học Đồng Nai và sinh học Hà Nội, thành lập từ năm 1998 đến năm 2025. Hòa Lạc thành lập sớm nhất và có diện tích lớn nhất.",
+                     "table" : {
+                        "headers" : [
+                           "Khu công nghệ cao",
+                           "Năm thành lập",
+                           "Diện tích",
+                           "Sản phẩm hoặc hướng phát triển chính"
+                        ],
+                        "rows" : [
+                           [
+                              "Hòa Lạc (Hà Nội)",
+                              "1998",
+                              "1586,0 ha",
+                              "Điện thoại thông minh 5G, thiết bị mạng 5G, ra-đa cảnh giới biển ứng dụng công nghệ 4G, 5G, cấu kiện động cơ máy bay, dụng cụ cắt gọt công nghệ cao trong công nghiệp hàng không"
+                           ],
+                           [
+                              "Thành phố Hồ Chí Minh",
+                              "2002",
+                              "913,2 ha",
+                              "Vi điện tử, công nghệ thông tin, viễn thông; cơ khí chính xác, tự động hóa; công nghệ sinh học trong dược phẩm và môi trường; năng lượng mới, vật liệu mới, công nghệ nano"
+                           ],
+                           [
+                              "Đà Nẵng",
+                              "2010",
+                              "1128,4 ha",
+                              "Công nghệ thông tin, truyền thông, phần mềm; vật liệu mới, năng lượng mới; tự động hóa và cơ khí chính xác; công nghệ môi trường, công nghệ phục vụ hóa dầu, công nghệ sinh học"
+                           ],
+                           [
+                              "Công nghệ sinh học Đồng Nai",
+                              "2016",
+                              "207,8 ha",
+                              "Nghiên cứu, ươm tạo, chuyển giao, ứng dụng công nghệ cao; đào tạo nhân lực; sản xuất, kinh doanh sản phẩm và dịch vụ công nghệ cao trong lĩnh vực công nghệ sinh học"
+                           ],
+                           [
+                              "Sinh học Hà Nội",
+                              "2025",
+                              "199,0 ha",
+                              "Y sinh học và dược phẩm sinh học; nông nghiệp công nghệ cao; công nghệ vi sinh và xử lí môi trường; thiết bị và giải pháp sinh học tiên tiến"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Phân tích được một số hình thức tổ chức lãnh thổ công nghiệp ở Việt Nam: khu công nghiệp, khu công nghệ cao."
+               ],
+               "number" : 18,
+               "page" : 83,
+               "title" : "Một số hình thức tổ chức lãnh thổ công nghiệp"
+            },
+            {
+               "figures" : [
+                  {
+                     "caption" : "Giá trị sản xuất ngành công nghiệp của nước ta giai đoạn 2010 – 2024",
+                     "id" : "bai-19-bang-19",
+                     "kind" : "bang",
+                     "label" : "Bảng 19",
+                     "page" : 86,
+                     "pedagogy" : "Em hãy chọn dạng biểu đồ cột để thể hiện sự thay đổi quy mô.",
+                     "summary" : "Giá trị sản xuất công nghiệp tăng liên tục, từ 3045,6 nghìn tỉ đồng năm 2010 lên 16929,7 nghìn tỉ đồng năm 2024, tăng hơn năm lần. Nguồn: Cục Thống kê.",
+                     "table" : {
+                        "headers" : [
+                           "Năm",
+                           "Giá trị sản xuất"
+                        ],
+                        "rows" : [
+                           [
+                              "2010",
+                              "3045,6 nghìn tỉ đồng"
+                           ],
+                           [
+                              "2015",
+                              "6817,3 nghìn tỉ đồng"
+                           ],
+                           [
+                              "2020",
+                              "11880,4 nghìn tỉ đồng"
+                           ],
+                           [
+                              "2024",
+                              "16929,7 nghìn tỉ đồng"
+                           ]
+                        ]
+                     }
+                  }
+               ],
+               "goals" : [
+                  "Vẽ được biểu đồ, nhận xét và giải thích tình hình phát triển và chuyển dịch cơ cấu ngành công nghiệp."
+               ],
+               "number" : 19,
+               "page" : 86,
+               "title" : "Thực hành: Vẽ biểu đồ, nhận xét và giải thích tình hình phát triển ngành công nghiệp"
+            },
+            {
+               "figures" : [],
+               "goals" : [
+                  "Khái quát được vai trò của ngành dịch vụ.",
+                  "Phân tích được các nhân tố ảnh hưởng của các ngành dịch vụ."
+               ],
+               "number" : 20,
+               "page" : 87,
+               "title" : "Vai trò, các nhân tố ảnh hưởng đến sự phát triển và phân bố các ngành dịch vụ"
+            }
+         ],
+         "number" : 3,
+         "title" : "Địa lí các ngành kinh tế"
+      }
+   ],
+   "fullTitle" : "Địa lí 12",
+   "id" : "dia-li-12",
+   "note" : "Nội dung được chuyển từ hình ảnh, bảng và biểu đồ trong sách sang chữ để nghe, gồm Bài 1 đến Bài 20. Phần chữ do AI chuyển từ bản quét nên có thể sai hoặc thiếu, em nên đối chiếu với sách in.",
+   "series" : "Kết nối tri thức với cuộc sống",
+   "title" : "Địa lí 12"
+}
